@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "note": "精选：从 pilot 的 30 件真实产物里挑出可用于展示/分享的作品，附策展人一句点评。不是排名，是「值得看」的集合。",
+  "collections": [
+    {
+      "id": "best-typography",
+      "title": "中文排版最能打的四张",
+      "desc": "T1 排版海报：文字准确性、信息层级、留白与网格。四张都可直接当真实海报用。",
+      "runs": [
+        "still-v1-P-T1-04-nb21-replicate",
+        "still-v1-P-T1-03-nb21-fal",
+        "still-v1-P-T1-01-nb21-fal",
+        "still-v1-P-T1-04-nb21-fal"
+      ]
+    },
+    {
+      "id": "best-art",
+      "title": "最像「人画的」四张",
+      "desc": "T2 插画：水彩纸边、笔触松弛度、光源一致性。看风格指令是否被真的执行。",
+      "runs": [
+        "still-v1-P-T2-01-nb21-fal",
+        "still-v1-P-T2-01-nb21-replicate",
+        "still-v1-P-T2-01-grok2-replicate",
+        "still-v1-P-T1-02-nb21-fal"
+      ]
+    },
+    {
+      "id": "best-photo",
+      "title": "写实摄影的四种味道",
+      "desc": "T3 雨夜霓虹：反射、招牌文字、浅景深层次。四个模型风格明显不同。",
+      "runs": [
+        "still-v1-P-T3-01-nb21-replicate",
+        "still-v1-P-T3-01-nb21-fal",
+        "still-v1-P-T3-01-flare-replicate",
+        "still-v1-P-T3-01-grok2-replicate"
+      ]
+    },
+    {
+      "id": "fail-cases",
+      "title": "反例：便宜 10 倍，但设计师会退回",
+      "desc": "同样的 prompt，只拿到「字对了」而没有设计。用于说明为什么不能只看单价。",
+      "runs": [
+        "still-v1-P-T1-01-grok2-replicate",
+        "still-v1-P-T1-03-grok2-replicate",
+        "still-v1-P-T2-01-flare-replicate"
+      ]
+    }
+  ]
+}

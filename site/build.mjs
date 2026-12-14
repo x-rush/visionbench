@@ -11,6 +11,10 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = join(HERE, 'data');
 const LB = JSON.parse(readFileSync(join(DATA, 'leaderboard.json'), 'utf8'));
 const RUNS = JSON.parse(readFileSync(join(DATA, 'runs.json'), 'utf8'));
+const CUR_PATH = join(HERE, '..', 'bench', 'curation.json');
+const CUR = existsSync(CUR_PATH) ? JSON.parse(readFileSync(CUR_PATH, 'utf8')) : { collections: [] };
+const RUN_BY_ID = new Map(RUNS.map((r) => [r.run_id, r]));
+const hasShare = (id) => existsSync(join(HERE, 'assets', `share-${id}.jpg`));
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const usd = (n) => (n == null ? '—' : '$' + Number(n).toFixed(4));
@@ -23,12 +27,13 @@ const MODEL_LABEL = { 'nb21': 'Nano Banana 2.1', 'grok2': 'Grok 2 Image', 'gpt2'
 const NAV = [
   ['index.html', '总览'],
   ['leaderboard.html', '榜单'],
+  ['featured.html', '精选'],
   ['gallery.html', '作品墙'],
   ['compare.html', '对比'],
   ['method.html', '方法'],
 ];
 
-function page({ title, path, body, desc }) {
+function page({ title, path, body, desc, og }) {
   const nav = NAV.map(([h, t]) => `<a href="${h}"${h === path ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   return `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -37,6 +42,13 @@ function page({ title, path, body, desc }) {
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc ?? '')}"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="${esc(title)}"/>
+<meta property="og:description" content="${esc(desc ?? '')}"/>
+<meta property="og:site_name" content="VisionBench"/>
+${og ? `<meta property="og:image" content="${esc(og)}"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="${esc(og)}"/>` : ''}
 <link rel="stylesheet" href="assets/style.css"/>
 </head>
 <body>
@@ -123,6 +135,13 @@ const indexBody = `<div class="wrap hero">
   <h2>分族领先者</h2>
   <p class="small">只有 T1（排版海报）能用 OCR 自动打分；T2/T3 靠专家 rubric。视频轴（M1–M8）尚未开跑。</p>
   <div class="grid g3">${topPerFam}</div>
+
+  <h2>精选作品</h2>
+  <p class="small">挑出 ${CUR.collections.reduce((n, c) => n + c.runs.length, 0)} 件值得单独看的作品，附 1200×630 分享卡。<a href="featured.html">看精选与分享卡 →</a></p>
+  <div class="gal" style="grid-template-columns:repeat(4,minmax(0,1fr))">${CUR.collections.flatMap((c) => c.runs.slice(0, 1)).map((id) => {
+    const r = RUN_BY_ID.get(id);
+    return r?.artifact ? `<a class="tile" href="run-${r.run_id}.html"><img src="artifacts/${thumb(r.artifact)}" alt="${esc(r.run_id)}" loading="lazy"/><div class="meta"><span class="who">${MODEL_LABEL[r.model.model] ?? r.model.model}</span><span class="score">${f2(r.expert_score)}</span></div></a>` : '';
+  }).join('')}</div>
 
   <h2>这次 pilot 的三个结论</h2>
   <div class="grid g2">
@@ -213,7 +232,8 @@ function runPage(r) {
   return page({
     title: `${r.run_id} · VisionBench`,
     path: 'leaderboard.html',
-    desc: r.prompt.slice(0, 120),
+    desc: `${MODEL_LABEL[r.model.model] ?? r.model.model} @ ${r.model.provider} · 专家分 ${f2(r.expert_score)} · ${usd(r.cost_usd)} · ${r.prompt.slice(0, 80)}`,
+    og: hasShare(r.run_id) ? `assets/share-${r.run_id}.jpg` : `artifacts/${thumb(r.artifact)}`,
     body: `<div class="wrap" style="padding-top:30px">
       <div class="eyebrow">run 证据 · ${r.family} · ${r.prompt_id}</div>
       <h1 style="font-size:clamp(20px,2.4vw,28px)">${esc(r.prompt.slice(0, 60))}${r.prompt.length > 60 ? '…' : ''}</h1>
@@ -263,6 +283,35 @@ function runPage(r) {
     </div>`,
   });
 }
+
+// ---------- 精选页 ----------
+const featuredBody = `<div class="wrap" style="padding-top:34px">
+  <h1>精选作品</h1>
+  <p class="lede">从 ${RUNS.length} 件真实产物里挑出来、值得单独看的集合。每张都附一条分享卡（1200×630），可直接下载发到 X / 小红书 / 即刻。</p>
+  ${CUR.collections.map((c) => {
+    const items = c.runs.map((id) => RUN_BY_ID.get(id)).filter(Boolean);
+    if (!items.length) return '';
+    return `<section id="${c.id}" style="margin-top:34px">
+      <div class="sec-head">
+        <h2 style="margin:0">${esc(c.title)}</h2>
+        <span class="small">${items.length} 件</span>
+      </div>
+      <p class="small" style="margin:6px 0 16px">${esc(c.desc)}</p>
+      <div class="gal">${items.map((r) => `
+        <a class="tile" href="run-${r.run_id}.html">
+          <img src="artifacts/${thumb(r.artifact)}" alt="${esc(r.run_id)}" loading="lazy"/>
+          <div class="meta"><span class="who">${MODEL_LABEL[r.model.model] ?? r.model.model} · ${r.model.provider}</span><span class="score">${f2(r.expert_score)} · ${usd(r.cost_usd)}</span></div>
+        </a>`).join('')}</div>
+      ${hasShare(items[0].run_id) ? `<p class="small" style="margin-top:10px">分享卡：<a href="assets/share-${items[0].run_id}.jpg" download>下載 1200×630</a>${items.slice(1).map((r) => hasShare(r.run_id) ? ` · <a href="assets/share-${r.run_id}.jpg" download>${esc(r.prompt_id)}</a>` : '').join('')}</p>` : ''}
+    </section>`;
+  }).join('')}
+  <h2>怎么用这些作品</h2>
+  <div class="card"><ul class="small" style="margin:0">
+    <li><b>做选题</b>：同一 prompt 的多模型并排图，本身就是一个可以发的内容（对比图天然有传播力）。</li>
+    <li><b>做素材</b>：全部为本项目自建 prompt 生成的产物；使用前请确认各 provider 的商用条款。</li>
+    <li><b>做证据</b>：每件都能点进 run 页，看到 prompt、参数、成本、OCR 判定与评审理由——被质疑时直接甩链接。</li>
+  </ul></div>
+</div>`;
 
 // ---------- 方法页 ----------
 const methodBody = `<div class="wrap" style="padding-top:34px">
@@ -324,8 +373,9 @@ node bench/aggregate.mjs && node site/build.mjs</pre>
 // ---------- 写文件 ----------
 writeFileSync(join(HERE, 'index.html'), page({ title: 'VisionBench · 视觉与动画生成能力评测', path: 'index.html', body: indexBody, desc: '同一批 prompt、同样参数、公开成本的视觉生成评测；每条分数可点开原始产物。' }));
 writeFileSync(join(HERE, 'leaderboard.html'), page({ title: '分族榜单 · VisionBench', path: 'leaderboard.html', body: lbBody, desc: '按任务族的中文排版/插画/写实能力榜单，含成本与证据。' }));
+writeFileSync(join(HERE, 'featured.html'), page({ title: '精选作品 · VisionBench', path: 'featured.html', body: featuredBody, desc: '从 30 件真实产物里挑出的值得看的集合，附可直接分享的 1200×630 卡片。', og: `artifacts/${thumb(RUN_BY_ID.get(CUR.collections[0]?.runs[0])?.artifact)}` }));
 writeFileSync(join(HERE, 'gallery.html'), page({ title: '作品墙 · VisionBench', path: 'gallery.html', body: galleryBody, desc: '全部真实产物，可筛选与放大。' }));
 writeFileSync(join(HERE, 'compare.html'), page({ title: '并排对比 · VisionBench', path: 'compare.html', body: cmpBody, desc: '同 prompt 多模型并排对比。' }));
 writeFileSync(join(HERE, 'method.html'), page({ title: '方法与局限 · VisionBench', path: 'method.html', body: methodBody, desc: '评测方法、打分公式与已知局限。' }));
 for (const r of RUNS) writeFileSync(join(HERE, `run-${r.run_id}.html`), runPage(r));
-console.log(`生成 ${6 + RUNS.length} 个页面`);
+console.log(`生成 ${7 + RUNS.length} 个页面`);
