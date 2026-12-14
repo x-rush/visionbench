@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>VisionBench · 视觉与动画生成能力评测</title>
+<meta name="description" content="同一批 prompt、同样参数、公开成本的视觉生成评测；每条分数可点开原始产物。"/>
+<link rel="stylesheet" href="assets/style.css"/>
+</head>
+<body>
+<header><div class="hd">
+  <div class="brand">Vision<span>Bench</span></div>
+  <div class="badges"><span class="badge pilot">pilot</span><span class="badge live">3 families</span><span class="badge">30 runs</span></div>
+  <nav><a href="index.html" aria-current="page">总览</a><a href="leaderboard.html">榜单</a><a href="gallery.html">作品墙</a><a href="compare.html">对比</a><a href="method.html">方法</a></nav>
+</div></header>
+<main>
+<div class="wrap hero">
+  <div class="eyebrow">Pilot run · still-v1 · 30 次真实生成</div>
+  <h1>同一个 prompt，五个模型，<br/>真实成本与真实产物。</h1>
+  <p class="lede">VisionBench 评测大模型生成<b>静态视觉作品</b>与<b>动画视频</b>的能力。每一条分数都能点开原始产物、prompt、参数、成本与评审理由。本次为 pilot：30 次真实调用，实扣 <b>$2.37</b>，全部产物公开。</p>
+  <div class="hero-stats">
+    <div class="stat"><b>30</b><span>真实生成</span></div>
+    <div class="stat"><b>3</b><span>任务族</span></div>
+    <div class="stat"><b>5</b><span>模型×通道</span></div>
+    <div class="stat"><b>$2.37</b><span>实扣总成本</span></div>
+    <div class="stat"><b>100%</b><span>产物可点开</span></div>
+  </div>
+</div>
+
+<div class="wrap"><div class="gal" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-top:30px"><a class="tile hero" href="run-still-v1-P-T1-04-nb21-replicate.html" style="display:block">
+    <img src="artifacts/still-v1-P-T1-04-nb21-replicate-thumb.jpg" alt="still-v1-P-T1-04-nb21-replicate" loading="eager"/>
+    <div class="meta"><span class="who">Nano Banana 2.1 · replicate</span><span class="score">5.00</span></div></a><a class="tile hero" href="run-still-v1-P-T1-03-nb21-fal.html" style="display:block">
+    <img src="artifacts/still-v1-P-T1-03-nb21-fal-thumb.jpg" alt="still-v1-P-T1-03-nb21-fal" loading="lazy"/>
+    <div class="meta"><span class="who">Nano Banana 2.1 · fal</span><span class="score">5.00</span></div></a><a class="tile hero" href="run-still-v1-P-T2-01-nb21-fal.html" style="display:block">
+    <img src="artifacts/still-v1-P-T2-01-nb21-fal-thumb.jpg" alt="still-v1-P-T2-01-nb21-fal" loading="lazy"/>
+    <div class="meta"><span class="who">Nano Banana 2.1 · fal</span><span class="score">4.65</span></div></a><a class="tile hero" href="run-still-v1-P-T3-01-nb21-replicate.html" style="display:block">
+    <img src="artifacts/still-v1-P-T3-01-nb21-replicate-thumb.jpg" alt="still-v1-P-T3-01-nb21-replicate" loading="lazy"/>
+    <div class="meta"><span class="who">Nano Banana 2.1 · replicate</span><span class="score">4.75</span></div></a></div></div>
+
+<div class="wrap">
+  <h2>分族领先者</h2>
+  <p class="small">只有 T1（排版海报）能用 OCR 自动打分；T2/T3 靠专家 rubric。视频轴（M1–M8）尚未开跑。</p>
+  <div class="grid g3"><div class="card">
+    <div class="eyebrow">T1 · 排版海报</div>
+    <div style="font-size:17px;font-weight:700">Nano Banana 2.1 <span class="prov">fal</span></div>
+    <div class="small" style="margin-top:4px">专家分 5.00 · $0.0556/次 · 文字覆盖 100%</div>
+    <div class="bar expert" style="margin-top:10px"><i style="width:100.00000000000003%"></i></div>
+    <div style="margin-top:12px"><a href="leaderboard.html#T1">看分族榜单 →</a></div>
+  </div><div class="card">
+    <div class="eyebrow">T2 · 插画/风格</div>
+    <div style="font-size:17px;font-weight:700">Nano Banana 2.1 <span class="prov">fal</span></div>
+    <div class="small" style="margin-top:4px">专家分 4.65 · $0.0486/次 · 文字覆盖 —</div>
+    <div class="bar expert" style="margin-top:10px"><i style="width:93.00000000000003%"></i></div>
+    <div style="margin-top:12px"><a href="leaderboard.html#T2">看分族榜单 →</a></div>
+  </div><div class="card">
+    <div class="eyebrow">T3 · 写实摄影</div>
+    <div style="font-size:17px;font-weight:700">Nano Banana 2.1 <span class="prov">replicate</span></div>
+    <div class="small" style="margin-top:4px">专家分 4.75 · $0.0340/次 · 文字覆盖 —</div>
+    <div class="bar expert" style="margin-top:10px"><i style="width:95.00000000000001%"></i></div>
+    <div style="margin-top:12px"><a href="leaderboard.html#T3">看分族榜单 →</a></div>
+  </div></div>
+
+  <h2>这次 pilot 的三个结论</h2>
+  <div class="grid g2">
+    <div class="card"><h3 style="margin-top:0">1 · 中文排版，贵的不一定对</h3>
+      <p class="small">T1 专家分：Nano Banana 2.1 在 fal <b>5.00</b>（$0.056/次），在 Replicate <b>4.85</b>（$0.034/次）。GPT Image 2 成本 3 倍（$0.16）却只拿 <b>4.51</b>；Grok 2 最便宜（$0.02）但版面几乎不做设计（<b>3.73</b>）。</p>
+      <div class="note">结论：中文海报优先 nb21；预算极紧且能接受"只有字对、没有设计"时才用 grok2。</div></div>
+    <div class="card"><h3 style="margin-top:0">2 · 风格遵循比"好看"更拉分</h3>
+      <p class="small">同一句"水彩插画"，Grok 2 给出厚涂油画、Flare 给出写实油画，只有 nb21 保留水彩纸边与晕染。风格指令偏离是 T2 分差的主要来源（4.65 vs 3.20）。</p>
+      <div class="note">结论：要特定画风，选 nb21 并在 prompt 里强化纸纹/笔触等可观察特征。</div></div>
+    <div class="card"><h3 style="margin-top:0">3 · 写实摄影差距最小，成本差最大</h3>
+      <p class="small">T3 五个模型都在 3.6–4.8 区间；nb21 在 Replicate 反而略胜 fal（4.75 vs 4.65），而单价只有 fal 的 61%。</p>
+      <div class="note">结论：写实类走 Replicate 的 nb21，性价比最高。</div></div>
+    <div class="card"><h3 style="margin-top:0">可信度自述</h3>
+      <p class="small">本次只有 30 次生成、每族 1–2 题，<b>没有统计显著性</b>。专家层是单人复核，非独立盲评；MLLM 评审与人类盲投尚未接入。方法页写明了所有局限——包括 OCR 读不出竖排书法体这类真实翻车。</p>
+      <div style="margin-top:10px"><a href="method.html">读方法与局限 →</a></div></div>
+  </div>
+</div>
+</main>
+<footer><div class="wrap">
+  <div>VisionBench · 生成于 2026-12-14 01:17 UTC · 套件 still-v1</div>
+  <div>每族仅 4 条 prompt × 1 张图，样本量不足以给出统计显著性结论；CI 与 BT 拟合留待扩样后启用。 · <a href="method.html">方法与局限</a></div>
+</div></footer>
+<div id="lb"><span class="x">×</span><img alt=""/><div class="cap"></div></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

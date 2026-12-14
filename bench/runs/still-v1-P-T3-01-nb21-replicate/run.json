@@ -1,0 +1,34 @@
+{
+  "run_id": "still-v1-P-T3-01-nb21-replicate",
+  "schema_version": 1,
+  "axis": "still",
+  "task_family": "T3",
+  "prompt_id": "P-T3-01",
+  "prompt_version": 1,
+  "prompt": "写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形",
+  "expected_text": [],
+  "seed": null,
+  "params": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K",
+    "extra": []
+  },
+  "model": {
+    "id": "nb21-replicate",
+    "model": "nb21",
+    "provider": "replicate"
+  },
+  "requested_at": "2026-12-12T15:35:32.694Z",
+  "latency_s": 17.6,
+  "cost_usd": 0.034,
+  "cost_source": "estimate",
+  "artifacts": [
+    {
+      "path": "artifact.jpg",
+      "bytes": 269978,
+      "sha256": "88a3e19e07901b13a65be4771b4766e2baaef53d772d155d0e11eef7350d2606"
+    }
+  ],
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,68 @@
+{
+  "run_id": "still-v1-P-T1-04-grok2-replicate",
+  "auto": {
+    "text_coverage": 1,
+    "text_cer": 0,
+    "text_metric_reliable": true,
+    "text_unread_items": 0,
+    "aspect_dev": 0,
+    "width": 864,
+    "height": 1152,
+    "bytes": 172461,
+    "sharpness": 2265.13,
+    "brightness": 231.81,
+    "contrast": 49.23,
+    "saturation": 0.008
+  },
+  "ocr_lines": 7,
+  "text_detail": [
+    {
+      "item": "数字文物修复特展",
+      "hit": true,
+      "nearest": "数字文物修复特展",
+      "cer": 0
+    },
+    {
+      "item": "2026.03.01",
+      "hit": true,
+      "nearest": "开展时间2026.03.01",
+      "cer": 0
+    },
+    {
+      "item": "2026.05.30",
+      "hit": true,
+      "nearest": "闭展时间 2026.05.30",
+      "cer": 0
+    },
+    {
+      "item": "浙江省博物馆之江馆区",
+      "hit": true,
+      "nearest": "地点 浙江省博物馆之江馆区",
+      "cer": 0
+    },
+    {
+      "item": "免费",
+      "hit": true,
+      "nearest": "NO.042",
+      "cer": 0
+    },
+    {
+      "item": "NO.042",
+      "hit": true,
+      "nearest": "NO.042",
+      "cer": 0
+    }
+  ],
+  "expected_text": [
+    "数字文物修复特展",
+    "2026.03.01",
+    "2026.05.30",
+    "浙江省博物馆之江馆区",
+    "免费",
+    "NO.042"
+  ],
+  "ocr_text": "NO.042\n数字文物修复特展\n开展时间2026.03.01\n闭展时间 2026.05.30\n地点 浙江省博物馆之江馆区\n票价 免费（需预约）\n开展时间 2026.03.01",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

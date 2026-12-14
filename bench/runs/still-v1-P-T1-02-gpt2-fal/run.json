@@ -1,0 +1,43 @@
+{
+  "run_id": "still-v1-P-T1-02-gpt2-fal",
+  "schema_version": 1,
+  "axis": "still",
+  "task_family": "T1",
+  "prompt_id": "P-T1-02",
+  "prompt_version": 1,
+  "prompt": "一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、暖米色底、宋体字，3:4 竖版",
+  "expected_text": [
+    "春风十里不如你",
+    "杭州",
+    "2026",
+    "春季展",
+    "西湖美术馆"
+  ],
+  "seed": null,
+  "params": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "extra": [
+      "--quality",
+      "medium"
+    ]
+  },
+  "model": {
+    "id": "gpt2-fal",
+    "model": "gpt2",
+    "provider": "fal"
+  },
+  "requested_at": "2026-12-12T15:37:24.210Z",
+  "latency_s": 32.1,
+  "cost_usd": 0.16,
+  "cost_source": "estimate",
+  "artifacts": [
+    {
+      "path": "artifact.png",
+      "bytes": 1584276,
+      "sha256": "a0ffacd7119dfdb48a69bdf09aed62edf43c6794c415f70f6b1f1564df391120"
+    }
+  ],
+  "status": "ok",
+  "error": null
+}

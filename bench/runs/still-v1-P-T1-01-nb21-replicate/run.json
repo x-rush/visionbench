@@ -1,0 +1,37 @@
+{
+  "run_id": "still-v1-P-T1-01-nb21-replicate",
+  "schema_version": 1,
+  "axis": "still",
+  "task_family": "T1",
+  "prompt_id": "P-T1-01",
+  "prompt_version": 1,
+  "prompt": "一张中文字体海报，主标题「城市夜行」四个大字，副标题「2026 城市影像展」，深色底、留白克制、网格对齐，3:4 竖版",
+  "expected_text": [
+    "城市夜行",
+    "2026 城市影像展"
+  ],
+  "seed": null,
+  "params": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "extra": []
+  },
+  "model": {
+    "id": "nb21-replicate",
+    "model": "nb21",
+    "provider": "replicate"
+  },
+  "requested_at": "2026-12-12T15:34:35.417Z",
+  "latency_s": 39.1,
+  "cost_usd": 0.034,
+  "cost_source": "estimate",
+  "artifacts": [
+    {
+      "path": "artifact.jpg",
+      "bytes": 137825,
+      "sha256": "bb6fe623a9c0cf4306dc3315409614013e8c52b954aec59e736ac22b682db066"
+    }
+  ],
+  "status": "ok",
+  "error": null
+}

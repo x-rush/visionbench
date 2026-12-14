@@ -1,0 +1,41 @@
+{
+  "run_id": "still-v1-P-T1-03-nb21-fal",
+  "schema_version": 1,
+  "axis": "still",
+  "task_family": "T1",
+  "prompt_id": "P-T1-03",
+  "prompt_version": 1,
+  "prompt": "一张中文音乐节海报，主标题两行：「西湖」在上、四个字「声浪计划」在下，主标题下方一行小字「2026.06.20-21 · 杭州黄龙体育中心 · 参演乐队 12 组」，左下角竖排小字「早鸟票 199 元 起」，英文副标「WEST LAKE SOUND WAVE」，深蓝底 + 荧光紫点缀，3:4 竖版",
+  "expected_text": [
+    "西湖",
+    "声浪计划",
+    "2026.06.20-21",
+    "杭州黄龙体育中心",
+    "早鸟票",
+    "WEST LAKE SOUND WAVE"
+  ],
+  "seed": null,
+  "params": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "extra": []
+  },
+  "model": {
+    "id": "nb21-fal",
+    "model": "nb21",
+    "provider": "fal"
+  },
+  "requested_at": "2026-12-14T01:04:58.373Z",
+  "latency_s": 25.3,
+  "cost_usd": 0.050679722,
+  "cost_source": "provider-usage.cost",
+  "artifacts": [
+    {
+      "path": "artifact.png",
+      "bytes": 2047436,
+      "sha256": "e667e5cdd0a9c7ab5c020a83dfe0e74c69a918ba603973351c52447c9bc2c740"
+    }
+  ],
+  "status": "ok",
+  "error": null
+}

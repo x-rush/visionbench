@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>分族榜单 · VisionBench</title>
+<meta name="description" content="按任务族的中文排版/插画/写实能力榜单，含成本与证据。"/>
+<link rel="stylesheet" href="assets/style.css"/>
+</head>
+<body>
+<header><div class="hd">
+  <div class="brand">Vision<span>Bench</span></div>
+  <div class="badges"><span class="badge pilot">pilot</span><span class="badge live">3 families</span><span class="badge">30 runs</span></div>
+  <nav><a href="index.html">总览</a><a href="leaderboard.html" aria-current="page">榜单</a><a href="gallery.html">作品墙</a><a href="compare.html">对比</a><a href="method.html">方法</a></nav>
+</div></header>
+<main>
+<div class="wrap" style="padding-top:34px">
+  <h1>分族榜单</h1>
+  <p class="lede">排序默认按<b>专家分</b>（文字准确性权重最高）。可切"按分数 / 按成本效率"；每行右侧可直接打开该模型在本族的代表作。</p>
+  <div class="toolbar">
+    <span class="small">排序：</span>
+    <span class="tab" data-sort="score" aria-pressed="true">专家分</span>
+    <span class="tab" data-sort="value" aria-pressed="false">成本效率（分/美元）</span>
+  </div>
+  <div class="note">⚠️ pilot：每族 1–2 题 × 1 张图。分数用于理解差异方向，不构成质量定论。</div>
+  
+<div id="T1" style="margin-top:34px">
+  <div class="sec-head"><h2 style="margin:0">T1 · 排版海报</h2>
+    <span class="small">专家评分 · 20 runs</span></div>
+  <p class="small" style="margin:6px 0 14px">专家评分（文字 0.35 / 指令 0.3 / 审美 0.2 / 崩坏 0.15），单人复核、非独立盲评 · <span class="tag warn">该族部分题目的文案是竖排/旋转文字，OCR 无法覆盖，已从文字覆盖率中剔除</span></p>
+  <div class="card"><table id="board"><thead><tr>
+    <th>#</th><th>模型</th><th class="num">专家分</th><th class="num">$/次</th><th class="num">每分成本</th><th class="num">文字覆盖</th><th class="num">耗时</th><th>证据</th>
+  </tr></thead><tbody><tr data-score="5.000000000000001" data-value="89.8640750598314">
+      <td class="rank">1</td>
+      <td><div class="mname">Nano Banana 2.1<span class="prov">fal</span></div>
+        <div class="bar expert"><i style="width:100.00000000000003%"></i></div></td>
+      <td class="num"><b>5.00</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0556</td>
+      <td class="num">$0.056<div class="small">每分</div></td>
+      <td class="num">100%</td>
+      <td class="num">32s</td>
+      <td><a href="artifacts/still-v1-P-T1-01-nb21-fal-full.jpg" data-lightbox="artifacts/still-v1-P-T1-01-nb21-fal-full.jpg" data-caption="nb21-fal">看作品</a></td>
+    </tr><tr data-score="4.8500000000000005" data-value="142.64705882352942">
+      <td class="rank">2</td>
+      <td><div class="mname">Nano Banana 2.1<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:97.00000000000001%"></i></div></td>
+      <td class="num"><b>4.85</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0340</td>
+      <td class="num">$0.035<div class="small">每分</div></td>
+      <td class="num">100%</td>
+      <td class="num">27s</td>
+      <td><a href="artifacts/still-v1-P-T1-01-nb21-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T1-01-nb21-replicate-full.jpg" data-caption="nb21-replicate">看作品</a></td>
+    </tr><tr data-score="4.5062500000000005" data-value="28.164062500000004">
+      <td class="rank">3</td>
+      <td><div class="mname">GPT Image 2<span class="prov">fal</span></div>
+        <div class="bar expert"><i style="width:90.12500000000001%"></i></div></td>
+      <td class="num"><b>4.51</b><div class="small">/ 5</div></td>
+      <td class="num">$0.1600</td>
+      <td class="num">$0.178<div class="small">每分</div></td>
+      <td class="num">100%</td>
+      <td class="num">35s</td>
+      <td><a href="artifacts/still-v1-P-T1-01-gpt2-fal-full.jpg" data-lightbox="artifacts/still-v1-P-T1-01-gpt2-fal-full.jpg" data-caption="gpt2-fal">看作品</a></td>
+    </tr><tr data-score="4.3500000000000005" data-value="33.984375">
+      <td class="rank">4</td>
+      <td><div class="mname">Flux / Flare<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:87.00000000000001%"></i></div></td>
+      <td class="num"><b>4.35</b><div class="small">/ 5</div></td>
+      <td class="num">$0.1280</td>
+      <td class="num">$0.147<div class="small">每分</div></td>
+      <td class="num">100%</td>
+      <td class="num">24s</td>
+      <td><a href="artifacts/still-v1-P-T1-01-flare-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T1-01-flare-replicate-full.jpg" data-caption="flare-replicate">看作品</a></td>
+    </tr><tr data-score="3.7312500000000006" data-value="186.56250000000003">
+      <td class="rank">5</td>
+      <td><div class="mname">Grok 2 Image<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:74.62500000000001%"></i></div></td>
+      <td class="num"><b>3.73</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0200</td>
+      <td class="num">$0.027<div class="small">每分</div></td>
+      <td class="num">100%</td>
+      <td class="num">10s</td>
+      <td><a href="artifacts/still-v1-P-T1-01-grok2-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T1-01-grok2-replicate-full.jpg" data-caption="grok2-replicate">看作品</a></td>
+    </tr></tbody></table></div>
+</div>
+<div id="T2" style="margin-top:34px">
+  <div class="sec-head"><h2 style="margin:0">T2 · 插画/风格</h2>
+    <span class="small">专家评分 · 5 runs</span></div>
+  <p class="small" style="margin:6px 0 14px">专家评分（文字 0.35 / 指令 0.3 / 审美 0.2 / 崩坏 0.15），单人复核、非独立盲评</p>
+  <div class="card"><table id="board"><thead><tr>
+    <th>#</th><th>模型</th><th class="num">专家分</th><th class="num">$/次</th><th class="num">每分成本</th><th class="num">文字覆盖</th><th class="num">耗时</th><th>证据</th>
+  </tr></thead><tbody><tr data-score="4.650000000000001" data-value="95.64219797124595">
+      <td class="rank">1</td>
+      <td><div class="mname">Nano Banana 2.1<span class="prov">fal</span></div>
+        <div class="bar expert"><i style="width:93.00000000000003%"></i></div></td>
+      <td class="num"><b>4.65</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0486</td>
+      <td class="num">$0.052<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">32s</td>
+      <td><a href="artifacts/still-v1-P-T2-01-nb21-fal-full.jpg" data-lightbox="artifacts/still-v1-P-T2-01-nb21-fal-full.jpg" data-caption="nb21-fal">看作品</a></td>
+    </tr><tr data-score="4.400000000000001" data-value="129.41176470588238">
+      <td class="rank">2</td>
+      <td><div class="mname">Nano Banana 2.1<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:88.00000000000003%"></i></div></td>
+      <td class="num"><b>4.40</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0340</td>
+      <td class="num">$0.039<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">17s</td>
+      <td><a href="artifacts/still-v1-P-T2-01-nb21-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T2-01-nb21-replicate-full.jpg" data-caption="nb21-replicate">看作品</a></td>
+    </tr><tr data-score="4.200000000000001" data-value="210.00000000000006">
+      <td class="rank">3</td>
+      <td><div class="mname">Grok 2 Image<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:84.00000000000001%"></i></div></td>
+      <td class="num"><b>4.20</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0200</td>
+      <td class="num">$0.024<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">8s</td>
+      <td><a href="artifacts/still-v1-P-T2-01-grok2-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T2-01-grok2-replicate-full.jpg" data-caption="grok2-replicate">看作品</a></td>
+    </tr><tr data-score="3.5250000000000004" data-value="22.03125">
+      <td class="rank">4</td>
+      <td><div class="mname">GPT Image 2<span class="prov">fal</span></div>
+        <div class="bar expert"><i style="width:70.5%"></i></div></td>
+      <td class="num"><b>3.53</b><div class="small">/ 5</div></td>
+      <td class="num">$0.1600</td>
+      <td class="num">$0.227<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">45s</td>
+      <td><a href="artifacts/still-v1-P-T2-01-gpt2-fal-full.jpg" data-lightbox="artifacts/still-v1-P-T2-01-gpt2-fal-full.jpg" data-caption="gpt2-fal">看作品</a></td>
+    </tr><tr data-score="3.2" data-value="25">
+      <td class="rank">5</td>
+      <td><div class="mname">Flux / Flare<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:64%"></i></div></td>
+      <td class="num"><b>3.20</b><div class="small">/ 5</div></td>
+      <td class="num">$0.1280</td>
+      <td class="num">$0.200<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">33s</td>
+      <td><a href="artifacts/still-v1-P-T2-01-flare-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T2-01-flare-replicate-full.jpg" data-caption="flare-replicate">看作品</a></td>
+    </tr></tbody></table></div>
+</div>
+<div id="T3" style="margin-top:34px">
+  <div class="sec-head"><h2 style="margin:0">T3 · 写实摄影</h2>
+    <span class="small">专家评分 · 5 runs</span></div>
+  <p class="small" style="margin:6px 0 14px">专家评分（文字 0.35 / 指令 0.3 / 审美 0.2 / 崩坏 0.15），单人复核、非独立盲评</p>
+  <div class="card"><table id="board"><thead><tr>
+    <th>#</th><th>模型</th><th class="num">专家分</th><th class="num">$/次</th><th class="num">每分成本</th><th class="num">文字覆盖</th><th class="num">耗时</th><th>证据</th>
+  </tr></thead><tbody><tr data-score="4.750000000000001" data-value="139.7058823529412">
+      <td class="rank">1</td>
+      <td><div class="mname">Nano Banana 2.1<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:95.00000000000001%"></i></div></td>
+      <td class="num"><b>4.75</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0340</td>
+      <td class="num">$0.036<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">18s</td>
+      <td><a href="artifacts/still-v1-P-T3-01-nb21-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T3-01-nb21-replicate-full.jpg" data-caption="nb21-replicate">看作品</a></td>
+    </tr><tr data-score="4.650000000000001" data-value="95.1208837102398">
+      <td class="rank">2</td>
+      <td><div class="mname">Nano Banana 2.1<span class="prov">fal</span></div>
+        <div class="bar expert"><i style="width:93.00000000000003%"></i></div></td>
+      <td class="num"><b>4.65</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0489</td>
+      <td class="num">$0.053<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">25s</td>
+      <td><a href="artifacts/still-v1-P-T3-01-nb21-fal-full.jpg" data-lightbox="artifacts/still-v1-P-T3-01-nb21-fal-full.jpg" data-caption="nb21-fal">看作品</a></td>
+    </tr><tr data-score="4.250000000000001" data-value="212.50000000000003">
+      <td class="rank">3</td>
+      <td><div class="mname">Grok 2 Image<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:85.00000000000001%"></i></div></td>
+      <td class="num"><b>4.25</b><div class="small">/ 5</div></td>
+      <td class="num">$0.0200</td>
+      <td class="num">$0.024<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">9s</td>
+      <td><a href="artifacts/still-v1-P-T3-01-grok2-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T3-01-grok2-replicate-full.jpg" data-caption="grok2-replicate">看作品</a></td>
+    </tr><tr data-score="4.1000000000000005" data-value="32.03125">
+      <td class="rank">4</td>
+      <td><div class="mname">Flux / Flare<span class="prov">replicate</span></div>
+        <div class="bar expert"><i style="width:82%"></i></div></td>
+      <td class="num"><b>4.10</b><div class="small">/ 5</div></td>
+      <td class="num">$0.1280</td>
+      <td class="num">$0.156<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">33s</td>
+      <td><a href="artifacts/still-v1-P-T3-01-flare-replicate-full.jpg" data-lightbox="artifacts/still-v1-P-T3-01-flare-replicate-full.jpg" data-caption="flare-replicate">看作品</a></td>
+    </tr><tr data-score="3.5750000000000006" data-value="22.343750000000004">
+      <td class="rank">5</td>
+      <td><div class="mname">GPT Image 2<span class="prov">fal</span></div>
+        <div class="bar expert"><i style="width:71.50000000000001%"></i></div></td>
+      <td class="num"><b>3.58</b><div class="small">/ 5</div></td>
+      <td class="num">$0.1600</td>
+      <td class="num">$0.224<div class="small">每分</div></td>
+      <td class="num">—</td>
+      <td class="num">47s</td>
+      <td><a href="artifacts/still-v1-P-T3-01-gpt2-fal-full.jpg" data-lightbox="artifacts/still-v1-P-T3-01-gpt2-fal-full.jpg" data-caption="gpt2-fal">看作品</a></td>
+    </tr></tbody></table></div>
+</div>
+  <h2>待接入</h2>
+  <div class="card"><p class="small" style="margin:0">Motion 轴（M1 文生视频 / M2 图生视频 / M3 镜头 / M4 物理 / M7 口播对嘴 …）尚未开跑：需要视频自动指标（光流、闪烁、音画对齐）与更长的生成时间预算。设计见 <a href="method.html">方法页</a>。</p></div>
+</div>
+</main>
+<footer><div class="wrap">
+  <div>VisionBench · 生成于 2026-12-14 01:17 UTC · 套件 still-v1</div>
+  <div>每族仅 4 条 prompt × 1 张图，样本量不足以给出统计显著性结论；CI 与 BT 拟合留待扩样后启用。 · <a href="method.html">方法与局限</a></div>
+</div></footer>
+<div id="lb"><span class="x">×</span><img alt=""/><div class="cap"></div></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

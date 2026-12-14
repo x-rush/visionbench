@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>still-v1-P-T3-01-gpt2-fal · VisionBench</title>
+<meta name="description" content="写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形"/>
+<link rel="stylesheet" href="assets/style.css"/>
+</head>
+<body>
+<header><div class="hd">
+  <div class="brand">Vision<span>Bench</span></div>
+  <div class="badges"><span class="badge pilot">pilot</span><span class="badge live">3 families</span><span class="badge">30 runs</span></div>
+  <nav><a href="index.html">总览</a><a href="leaderboard.html" aria-current="page">榜单</a><a href="gallery.html">作品墙</a><a href="compare.html">对比</a><a href="method.html">方法</a></nav>
+</div></header>
+<main>
+<div class="wrap" style="padding-top:30px">
+      <div class="eyebrow">run 证据 · T3 · P-T3-01</div>
+      <h1 style="font-size:clamp(20px,2.4vw,28px)">写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形</h1>
+      <div class="detail">
+        <div>
+          <a href="artifacts/still-v1-P-T3-01-gpt2-fal-full.jpg" data-lightbox="artifacts/still-v1-P-T3-01-gpt2-fal-full.jpg" data-caption="still-v1-P-T3-01-gpt2-fal">
+            <img src="artifacts/still-v1-P-T3-01-gpt2-fal-full.jpg" alt="still-v1-P-T3-01-gpt2-fal" style="width:100%;border-radius:12px;border:1px solid var(--line)"/>
+          </a>
+          <p class="small" style="margin-top:8px">点图放大 · <a href="artifacts/still-v1-P-T3-01-gpt2-fal-full.jpg" download>下载 1600px 版</a> · 原始文件 still-v1-P-T3-01-gpt2-fal.png（1843KB，可由 runner 重建）</p>
+        </div>
+        <div>
+          <div class="card">
+            <div class="eyebrow">模型</div>
+            <div style="font-size:17px;font-weight:700">GPT Image 2<span class="prov">fal</span></div>
+            <div class="kv" style="margin-top:12px">
+              <b>专家分</b><span><b>3.58</b> / 5</span>
+              <b>成本</b><span>$0.1600 <span class="small">(估算)</span></span>
+              <b>耗时</b><span>47.2s</span>
+              <b>画幅</b><span>1024×1024</span>
+              <b>请求画幅</b><span>1:1（偏差 0.0%）</span>
+              <b>文字覆盖</b><span>—</span>
+              <b>CER</b><span>—</span>
+              <b>边缘密度</b><span>1038.93 <span class="small">（768px 归一化；随内容变化，不作画质用）</span></span>
+              <b>SHA256</b><span class="mono small">c4cac9759ba6c6ef…</span>
+            </div>
+          </div>
+          <div class="card" style="margin-top:14px">
+            <div class="eyebrow">专家 rubric</div>
+            <div class="kv">
+              <b>文字准确</b><span>3.5 / 5</span>
+              <b>指令遵循</b><span>3.5 / 5</span>
+              <b>审美</b><span>3.5 / 5</span>
+              <b>崩坏</b><span>4 / 5</span>
+            </div>
+            <div class="note" style="margin-top:10px">日式招牌为主、画面偏平，未体现 35mm 浅景深的层次</div>
+            <div class="small" style="margin-top:6px">单人多模态复核 · 非独立盲评（见 <a href="method.html">方法</a>）</div>
+          </div>
+        </div>
+      </div>
+
+      <h2>Prompt（可复制）</h2>
+      <pre>写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形</pre>
+      
+      
+      <h2>复跑</h2>
+      <pre>node bench/runner.mjs --prompt P-T3-01 --only gpt2-fal</pre>
+    </div>
+</main>
+<footer><div class="wrap">
+  <div>VisionBench · 生成于 2026-12-14 01:17 UTC · 套件 still-v1</div>
+  <div>每族仅 4 条 prompt × 1 张图，样本量不足以给出统计显著性结论；CI 与 BT 拟合留待扩样后启用。 · <a href="method.html">方法与局限</a></div>
+</div></footer>
+<div id="lb"><span class="x">×</span><img alt=""/><div class="cap"></div></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

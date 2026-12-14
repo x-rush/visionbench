@@ -1,0 +1,63 @@
+{
+  "run_id": "still-v1-P-T1-02-nb21-replicate",
+  "auto": {
+    "text_coverage": 0.8,
+    "text_cer": 0,
+    "text_metric_reliable": false,
+    "text_unread_items": 1,
+    "aspect_dev": 0.004444444444444399,
+    "width": 896,
+    "height": 1200,
+    "bytes": 160878,
+    "sharpness": 1751.15,
+    "brightness": 220.09,
+    "contrast": 49.39,
+    "saturation": 0.098
+  },
+  "ocr_lines": 7,
+  "text_detail": [
+    {
+      "item": "春风十里不如你",
+      "hit": false,
+      "nearest": "春风十里6",
+      "cer": 0.429
+    },
+    {
+      "item": "杭州",
+      "hit": true,
+      "nearest": "春风十里6",
+      "cer": 0
+    },
+    {
+      "item": "2026",
+      "hit": true,
+      "nearest": "春风十里6",
+      "cer": 0
+    },
+    {
+      "item": "春季展",
+      "hit": true,
+      "nearest": "春风十里6",
+      "cer": 0
+    },
+    {
+      "item": "西湖美术馆",
+      "hit": true,
+      "nearest": "西湖",
+      "cer": 0
+    }
+  ],
+  "expected_text": [
+    "春风十里不如你",
+    "杭州",
+    "2026",
+    "春季展",
+    "西湖美术馆"
+  ],
+  "ocr_text": "春风十里6\n不如你\n杭州•2026春季展・西湖美术馆\n西湖\n术馆\n春风十里®\n杭州・2026春季展・西湖美术馆",
+  "failures": [
+    "OCR-UNCOVERED"
+  ],
+  "judges": [],
+  "human": null
+}

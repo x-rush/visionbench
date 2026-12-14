@@ -1,0 +1,24 @@
+{
+  "run_id": "still-v1-P-T3-01-nb21-fal",
+  "auto": {
+    "text_coverage": null,
+    "text_cer": null,
+    "text_metric_reliable": null,
+    "text_unread_items": 0,
+    "aspect_dev": 0,
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1866469,
+    "sharpness": 983.99,
+    "brightness": 68.46,
+    "contrast": 60.79,
+    "saturation": 0.172
+  },
+  "ocr_lines": 17,
+  "text_detail": null,
+  "expected_text": [],
+  "ocr_text": "F.E\n居酒屋\n食\n飯\n半9188号\n980-2856\n2:0000\nCGC\n51\n店\n適\nM9\n商\n居酒\nF.EE\n安协\n#918881",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

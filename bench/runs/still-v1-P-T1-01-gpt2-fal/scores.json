@@ -1,0 +1,40 @@
+{
+  "run_id": "still-v1-P-T1-01-gpt2-fal",
+  "auto": {
+    "text_coverage": 1,
+    "text_cer": 0,
+    "text_metric_reliable": true,
+    "text_unread_items": 0,
+    "aspect_dev": 0,
+    "width": 768,
+    "height": 1024,
+    "bytes": 1110956,
+    "sharpness": 1404.75,
+    "brightness": 30.86,
+    "contrast": 55.64,
+    "saturation": 0.046
+  },
+  "ocr_lines": 28,
+  "text_detail": [
+    {
+      "item": "城市夜行",
+      "hit": true,
+      "nearest": "城市",
+      "cer": 0
+    },
+    {
+      "item": "2026 城市影像展",
+      "hit": true,
+      "nearest": "2026 城市影像展",
+      "cer": 0
+    }
+  ],
+  "expected_text": [
+    "城市夜行",
+    "2026 城市影像展"
+  ],
+  "ocr_text": "2026 城市影像展\n展努时间\n2026\n04.18-05.31\n展炎地点\n城市美木馆 3F\n影像厅\n记漫城市的光照\n探素夜的另一种真实\nCITY\nNIGHT WALK\n城市\n夜行\n展炎时间\n展斯地点\n城市美术馆 3F\n记承城市的光影\n探囊夜的另一种真实\n城市影像展\n展劣时间\n照步地点\n记漫城市的光影\n探索夜的另一种真实\n展児封间\n04.18-05.31|\n購比旅成\n纪头城声的光影\nNIGHY WA",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

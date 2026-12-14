@@ -1,0 +1,41 @@
+{
+  "run_id": "still-v1-P-T1-04-grok2-replicate",
+  "schema_version": 1,
+  "axis": "still",
+  "task_family": "T1",
+  "prompt_id": "P-T1-04",
+  "prompt_version": 1,
+  "prompt": "一张中文展览信息图海报，标题「数字文物修复特展」，下方四行紧凑信息：开展时间 2026.03.01、闭展时间 2026.05.30、地点 浙江省博物馆之江馆区、票价 免费（需预约），右下角二维码占位方块，右上角小字「NO.042」，米白底黑色字，信息层级清晰、网格严格对齐，3:4 竖版",
+  "expected_text": [
+    "数字文物修复特展",
+    "2026.03.01",
+    "2026.05.30",
+    "浙江省博物馆之江馆区",
+    "免费",
+    "NO.042"
+  ],
+  "seed": null,
+  "params": {
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "extra": []
+  },
+  "model": {
+    "id": "grok2-replicate",
+    "model": "grok2",
+    "provider": "replicate"
+  },
+  "requested_at": "2026-12-14T01:06:30.681Z",
+  "latency_s": 7.6,
+  "cost_usd": 0.02,
+  "cost_source": "estimate",
+  "artifacts": [
+    {
+      "path": "artifact.jpg",
+      "bytes": 172461,
+      "sha256": "2da1bf57e5017b2bf2046122c0b001c8a463baf2cb4904929fa418a8c508514e"
+    }
+  ],
+  "status": "ok",
+  "error": null
+}

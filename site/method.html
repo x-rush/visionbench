@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>方法与局限 · VisionBench</title>
+<meta name="description" content="评测方法、打分公式与已知局限。"/>
+<link rel="stylesheet" href="assets/style.css"/>
+</head>
+<body>
+<header><div class="hd">
+  <div class="brand">Vision<span>Bench</span></div>
+  <div class="badges"><span class="badge pilot">pilot</span><span class="badge live">3 families</span><span class="badge">30 runs</span></div>
+  <nav><a href="index.html">总览</a><a href="leaderboard.html">榜单</a><a href="gallery.html">作品墙</a><a href="compare.html">对比</a><a href="method.html" aria-current="page">方法</a></nav>
+</div></header>
+<main>
+<div class="wrap" style="padding-top:34px">
+  <h1>方法与局限</h1>
+  <p class="lede">所有分数都能追到 prompt、参数、成本与评审理由。这一页写清怎么做、以及现在还做不到什么。</p>
+
+  <h2>1 · 生成了什么</h2>
+  <div class="card"><div class="kv">
+    <b>套件</b><span>still-v1（6 条 prompt，T1 4 条 + T2 1 条 + T3 1 条）</span>
+    <b>模型×通道</b><span>nb21-fal · nb21-replicate · gpt2-fal · flare-replicate · grok2-replicate</span>
+    <b>规模</b><span>30 次生成，每 (模型, prompt) 1 张</span>
+    <b>成本</b><span>实扣合计 $2.3721（fal 走 usage.cost 实扣，Replicate 走账本估算）</span>
+  </div></div>
+
+  <h2>2 · 三层评审</h2>
+  <div class="grid g3">
+    <div class="card"><h3 style="margin-top:0">自动指标（已启用）</h3><ul class="small">
+      <li><b>多尺度 OCR</b>：macOS Vision，原图 + 1600/1000/640 三档缩放，合并行去重</li>
+      <li><b>形近字归一</b>：巿→市、巳/己→已（保留原始 OCR 供复核）</li>
+      <li><b>画幅偏差</b>：实际宽高比与请求的偏差</li>
+      <li><b>清晰度</b>：拉普拉斯方差（注意：与分辨率/压缩相关，非"质量"）</li>
+    </ul></div>
+    <div class="card"><h3 style="margin-top:0">专家 rubric（已启用，单人）</h3><ul class="small">
+      <li>文字准确 0.35 · 指令遵循 0.3 · 审美 0.2 · 崩坏 0.15</li>
+      <li>逐张复核，理由写进每个 run 页</li>
+      <li><b>局限</b>：单人、非盲评、不可复跑 → 只作 v0 占位</li>
+    </ul></div>
+    <div class="card"><h3 style="margin-top:0">MLLM + 人类盲投（未接入）</h3><ul class="small">
+      <li>双家族 MLLM 成对比较（换序一致性过滤）</li>
+      <li>Arena 盲投 + 5–8 人专家小组，报告 Krippendorff α</li>
+      <li>Bradley–Terry 拟合 + bootstrap CI，样本不足则灰显</li>
+    </ul></div>
+  </div>
+
+  <h2>3 · 真实翻过的车（都留着）</h2>
+  <div class="card">
+    <div class="note"><b>OCR 漏读超大字</b>：GPT Image 2 的主标题单字约 200px，原图尺度 Vision 完全读不到；加 640 宽缩放后才读到。→ 已改为多尺度。</div>
+    <div class="note"><b>OCR 读不出竖排书法</b>：nb21 的"春风十里不如你"竖排毛笔字，四个尺度 + 双向旋转 + 分区放大都只读出"春"。→ 标记 <span class="tag warn">OCR-UNCOVERED</span> 并从文字分中剔除，不当成模型写错。</div>
+    <div class="note"><b>OCR 读不出旋转竖排小字</b>：音乐节海报左下角"早鸟票 199 元起"是 90° 旋转竖排，五个模型都画对了，OCR 只读到"199"。→ 同样归入未覆盖。</div>
+    <div class="note"><b>清晰度会骗人</b>：Replicate 的 nb21 图 <i>sharpness</i> 高于 fal，但那是 jpg 与 png 的压缩差，不是画质差。→ 站上不把 sharpness 当作质量主指标。</div>
+    <div class="note"><b>干净文字不代表好排版</b>：T1 五个模型文字覆盖率都是 100%，但专家分从 3.73 到 5.00。→ 这正是必须有人类/MLLM 层的原因。</div>
+  </div>
+
+  <h2>4 · 复现</h2>
+  <pre># 1) 生成（花钱，先 --dry-run 看价单）
+node bench/runner.mjs --dry-run
+node bench/runner.mjs --skip-existing
+
+# 2) 打分（多尺度 OCR + 图像统计）
+VB_PYTHON=/path/to/python node bench/score.mjs
+
+# 3) 聚合 + 生成站点
+node bench/aggregate.mjs && node site/build.mjs</pre>
+
+  <h2>5 · 为什么现在只有图像轴</h2>
+  <div class="card"><p class="small" style="margin:0">视频轴（M1–M8）需要光流/闪烁/音画对齐等指标与更长的生成预算，且单条 5s 视频在 $0.03–1.8 之间。设计已完成（见仓库 design/01-methodology.md），待接入。</p></div>
+</div>
+</main>
+<footer><div class="wrap">
+  <div>VisionBench · 生成于 2026-12-14 01:17 UTC · 套件 still-v1</div>
+  <div>每族仅 4 条 prompt × 1 张图，样本量不足以给出统计显著性结论；CI 与 BT 拟合留待扩样后启用。 · <a href="method.html">方法与局限</a></div>
+</div></footer>
+<div id="lb"><span class="x">×</span><img alt=""/><div class="cap"></div></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

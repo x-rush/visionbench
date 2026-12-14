@@ -1,0 +1,24 @@
+{
+  "run_id": "still-v1-P-T3-01-nb21-replicate",
+  "auto": {
+    "text_coverage": null,
+    "text_cer": null,
+    "text_metric_reliable": null,
+    "text_unread_items": 0,
+    "aspect_dev": 0,
+    "width": 1024,
+    "height": 1024,
+    "bytes": 269978,
+    "sharpness": 1014.21,
+    "brightness": 79.13,
+    "contrast": 62.75,
+    "saturation": 0.197
+  },
+  "ocr_lines": 21,
+  "text_detail": null,
+  "expected_text": [],
+  "ocr_text": "蒸夜市\n鏖蕺飯店\n敘耬饭店\n座義会席LED 1留\n東氣\n鏖醸飯店\n皆南新力/選養郎\n赦耬饭店\n無純宝産LED 1定段\n快\n網咖\n廣茄丼/濟强麗\n茶\n衛\n繁夜市）\n赦耬飯店\n第美念席LED 從E\n網士饼\n蒸夜市面\n參醸飯店\n（接飯店",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

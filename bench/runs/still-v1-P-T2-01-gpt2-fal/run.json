@@ -1,0 +1,37 @@
+{
+  "run_id": "still-v1-P-T2-01-gpt2-fal",
+  "schema_version": 1,
+  "axis": "still",
+  "task_family": "T2",
+  "prompt_id": "P-T2-01",
+  "prompt_version": 1,
+  "prompt": "手绘水彩插画：一只橘猫坐在雨夜书桌前看一封旧信，暖黄台灯，窗上雨滴，柔和颗粒感，构图安静，1:1 方形",
+  "expected_text": [],
+  "seed": null,
+  "params": {
+    "aspect_ratio": "1:1",
+    "resolution": "1K",
+    "extra": [
+      "--quality",
+      "medium"
+    ]
+  },
+  "model": {
+    "id": "gpt2-fal",
+    "model": "gpt2",
+    "provider": "fal"
+  },
+  "requested_at": "2026-12-12T15:38:09.539Z",
+  "latency_s": 45.3,
+  "cost_usd": 0.16,
+  "cost_source": "estimate",
+  "artifacts": [
+    {
+      "path": "artifact.png",
+      "bytes": 2342293,
+      "sha256": "d9f253fa694992109792417ac9ecbcbfe738eb0964894da4a54476392a9b8249"
+    }
+  ],
+  "status": "ok",
+  "error": null
+}

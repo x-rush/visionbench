@@ -1,0 +1,40 @@
+{
+  "run_id": "still-v1-P-T1-01-nb21-fal",
+  "auto": {
+    "text_coverage": 1,
+    "text_cer": 0,
+    "text_metric_reliable": true,
+    "text_unread_items": 0,
+    "aspect_dev": 0.004444444444444399,
+    "width": 896,
+    "height": 1200,
+    "bytes": 1536257,
+    "sharpness": 2415.2,
+    "brightness": 57.18,
+    "contrast": 83.13,
+    "saturation": 0.082
+  },
+  "ocr_lines": 23,
+  "text_detail": [
+    {
+      "item": "城市夜行",
+      "hit": true,
+      "nearest": "城市",
+      "cer": 0
+    },
+    {
+      "item": "2026 城市影像展",
+      "hit": true,
+      "nearest": "2026城市影像展",
+      "cer": 0
+    }
+  ],
+  "expected_text": [
+    "城市夜行",
+    "2026 城市影像展"
+  ],
+  "ocr_text": "城市\n夜行\nNIGHT WALK\nSO 800\n31°13*N / 121°28\"E\n2026城市影像展\n（2026 URBAN IMAGE EXHIBITION）\n时间／ DATE:2026.10.15 -11.15\n地点：城市影像艺术中心\nGPS 31°13'N /121°28E\nSHUTTER / 1/60s\nISO 800\nFILM & URBAN WALKERS\n城帀\n50800\n31°13'N/121°28E\n时间/DATE:2026.10.15-11.15\nGPS 31°13 N / 121°28'E\nGPS 31°13'N/121°28E\nSHUTTER /1/60s\n31°13N /121°28'E\nGPS 31°13'N /121°28'E\nSHUTTER/ 1/60s",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

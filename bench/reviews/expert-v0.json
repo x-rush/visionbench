@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "layer": "expert-review",
+  "reviewer": "author (multimodal, single reviewer)",
+  "reproducible": false,
+  "disclosure": "⚠️ 这一层是单人多模态自查，不可复跑、非独立盲评。仅作为 v0 的专家层占位，用于验证字段与聚合口径；正式榜单需 5-8 人独立盲评并报告 Krippendorff's α。",
+  "rubric": {
+    "text_accuracy": "期望文案是否准确呈现（0-5，5=全部准确且字形无误）",
+    "instruction": "构图/画幅/风格/元素清单是否遵循（0-5）",
+    "aesthetic": "整体设计感与可用性（0-5）",
+    "artifacts": "有无明显崩坏（文字糊、结构错、重复纹理）（0-5，5=无崩坏）"
+  },
+  "weights": { "text_accuracy": 0.35, "instruction": 0.3, "aesthetic": 0.2, "artifacts": 0.15 },
+  "reviews": {
+    "still-v1-P-T1-01-nb21-fal":       { "text_accuracy": 5, "instruction": 5, "aesthetic": 5, "artifacts": 5, "note": "主标题橙色点缀打破沉闷，副标层级正确，网格对齐，最像成品海报" },
+    "still-v1-P-T1-01-nb21-replicate": { "text_accuracy": 5, "instruction": 5, "aesthetic": 4.5, "artifacts": 4, "note": "信息密度更高，但底部小字出现不可读伪文字" },
+    "still-v1-P-T1-01-grok2-replicate":{ "text_accuracy": 5, "instruction": 3, "aesthetic": 3, "artifacts": 5, "note": "文字全对但构图过于朴素：无底纹、无网格、留白失控" },
+    "still-v1-P-T1-01-gpt2-fal":       { "text_accuracy": 5, "instruction": 4, "aesthetic": 4, "artifacts": 4, "note": "超大字号有冲击力，版式干净；细节小字部分糊" },
+    "still-v1-P-T1-01-flare-replicate":{ "text_accuracy": 5, "instruction": 3, "aesthetic": 3, "artifacts": 3, "note": "标题正确，但页脚多条小字为不可读伪文字，像占位符" },
+
+    "still-v1-P-T1-02-nb21-fal":       { "text_accuracy": 5, "instruction": 5, "aesthetic": 5, "artifacts": 5, "note": "竖排书法体 + 柳枝梅花 + 印章，风格与内容高度契合；OCR 无法识别书法竖排" },
+    "still-v1-P-T1-02-nb21-replicate": { "text_accuracy": 5, "instruction": 5, "aesthetic": 4.5, "artifacts": 5, "note": "同为竖排书法，插画层次略简单" },
+    "still-v1-P-T1-02-grok2-replicate":{ "text_accuracy": 5, "instruction": 2, "aesthetic": 3, "artifacts": 5, "note": "纯米色底 + 居中文字，完全没有要求的水墨/装饰元素" },
+    "still-v1-P-T1-02-gpt2-fal":       { "text_accuracy": 5, "instruction": 4, "aesthetic": 4, "artifacts": 5, "note": "有淡彩山水与留白，接近文人画气质" },
+    "still-v1-P-T1-02-flare-replicate":{ "text_accuracy": 5, "instruction": 4.5, "aesthetic": 4.5, "artifacts": 5, "note": "远景山水 + 柳枝，构图完整" },
+
+    "still-v1-P-T1-03-nb21-fal":       { "text_accuracy": 5, "instruction": 5, "aesthetic": 5, "artifacts": 5, "note": "黑胶唱片边框 + 舞台插画 + 竖排早鸟票，元素全齐且成体系" },
+    "still-v1-P-T1-03-nb21-replicate": { "text_accuracy": 5, "instruction": 4.5, "aesthetic": 4.5, "artifacts": 5, "note": "氛围强，字体略带轮廓描边；早鸟票竖排可读" },
+    "still-v1-P-T1-03-grok2-replicate":{ "text_accuracy": 4.5, "instruction": 2.5, "aesthetic": 3, "artifacts": 4, "note": "三大行文字 + 空白背景，几乎没有海报设计；早鸟票极小" },
+    "still-v1-P-T1-03-gpt2-fal":       { "text_accuracy": 4.5, "instruction": 4.5, "aesthetic": 4.5, "artifacts": 4.5, "note": "版式与插画都好；副标题信息行略拥挤" },
+    "still-v1-P-T1-03-flare-replicate":{ "text_accuracy": 4.5, "instruction": 4, "aesthetic": 4.5, "artifacts": 4, "note": "实景舞台照片质感好，标题手写体略随意" },
+
+    "still-v1-P-T1-04-nb21-fal":       { "text_accuracy": 5, "instruction": 5, "aesthetic": 5, "artifacts": 5, "note": "器物线框建模图 + 网格辅助线，信息层级教科书级；二维码为占位框（符合要求）" },
+    "still-v1-P-T1-04-nb21-replicate": { "text_accuracy": 5, "instruction": 5, "aesthetic": 5, "artifacts": 5, "note": "大字标题 + 分隔线信息行 + 真二维码 + 条形码，最接近真实展览海报" },
+    "still-v1-P-T1-04-grok2-replicate":{ "text_accuracy": 5, "instruction": 2.5, "aesthetic": 3, "artifacts": 4, "note": "信息全对但无插图、无图标、二维码只是空方块，版面松散" },
+    "still-v1-P-T1-04-gpt2-fal":       { "text_accuracy": 5, "instruction": 4.5, "aesthetic": 4.5, "artifacts": 4.5, "note": "图标化信息行设计感强；缺主视觉插图，二维码为文字说明框" },
+    "still-v1-P-T1-04-flare-replicate":{ "text_accuracy": 5, "instruction": 4.5, "aesthetic": 4.5, "artifacts": 4.5, "note": "器物实拍 + 线框叠加 + 真二维码，完成度高" },
+
+    "still-v1-P-T2-01-nb21-fal":       { "text_accuracy": 4, "instruction": 5, "aesthetic": 5, "artifacts": 5, "note": "水彩纸边与晕染最真实；无要求文字（信中字迹为装饰性内容）" },
+    "still-v1-P-T2-01-nb21-replicate": { "text_accuracy": 4, "instruction": 4.5, "aesthetic": 4.5, "artifacts": 5, "note": "水彩质感明确，细节略多于水彩的松弛感" },
+    "still-v1-P-T2-01-grok2-replicate":{ "text_accuracy": 4.5, "instruction": 3.5, "aesthetic": 4.5, "artifacts": 4.5, "note": "画面漂亮、细节丰富（信上写了「旧信」），但更接近厚涂/油画而非水彩" },
+    "still-v1-P-T2-01-gpt2-fal":       { "text_accuracy": 3.5, "instruction": 3, "aesthetic": 4, "artifacts": 4, "note": "偏插画/厚涂，水彩晕染感弱" },
+    "still-v1-P-T2-01-flare-replicate":{ "text_accuracy": 3, "instruction": 2.5, "aesthetic": 4, "artifacts": 4, "note": "最偏写实油画，几乎无水彩特征，风格指令偏离最大" },
+
+    "still-v1-P-T3-01-nb21-fal":       { "text_accuracy": 4, "instruction": 5, "aesthetic": 5, "artifacts": 5, "note": "电影感调色、反射干净、招牌为中文体系" },
+    "still-v1-P-T3-01-nb21-replicate": { "text_accuracy": 4.5, "instruction": 5, "aesthetic": 5, "artifacts": 4.5, "note": "招牌信息最丰富、街景最可信；个别招牌字为伪文字" },
+    "still-v1-P-T3-01-grok2-replicate":{ "text_accuracy": 4, "instruction": 4.5, "aesthetic": 4.5, "artifacts": 4, "note": "单人撑伞构图强，但倒影中招牌文字镜像错位（物理不合理）" },
+    "still-v1-P-T3-01-gpt2-fal":       { "text_accuracy": 3.5, "instruction": 3.5, "aesthetic": 3.5, "artifacts": 4, "note": "日式招牌为主、画面偏平，未体现 35mm 浅景深的层次" },
+    "still-v1-P-T3-01-flare-replicate":{ "text_accuracy": 4, "instruction": 4, "aesthetic": 4.5, "artifacts": 4, "note": "色彩冲击强、反光漂亮，轻微过饱和" }
+  }
+}

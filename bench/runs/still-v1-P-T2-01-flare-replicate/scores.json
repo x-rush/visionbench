@@ -1,0 +1,24 @@
+{
+  "run_id": "still-v1-P-T2-01-flare-replicate",
+  "auto": {
+    "text_coverage": null,
+    "text_cer": null,
+    "text_metric_reliable": null,
+    "text_unread_items": 0,
+    "aspect_dev": 0,
+    "width": 1024,
+    "height": 1024,
+    "bytes": 387542,
+    "sharpness": 714.12,
+    "brightness": 85.36,
+    "contrast": 46.22,
+    "saturation": 0.283
+  },
+  "ocr_lines": 0,
+  "text_detail": null,
+  "expected_text": [],
+  "ocr_text": "",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

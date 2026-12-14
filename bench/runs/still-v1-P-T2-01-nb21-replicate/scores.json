@@ -1,0 +1,24 @@
+{
+  "run_id": "still-v1-P-T2-01-nb21-replicate",
+  "auto": {
+    "text_coverage": null,
+    "text_cer": null,
+    "text_metric_reliable": null,
+    "text_unread_items": 0,
+    "aspect_dev": 0,
+    "width": 1024,
+    "height": 1024,
+    "bytes": 252797,
+    "sharpness": 1635.67,
+    "brightness": 134.14,
+    "contrast": 76.33,
+    "saturation": 0.166
+  },
+  "ocr_lines": 1,
+  "text_detail": null,
+  "expected_text": [],
+  "ocr_text": "Wo",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

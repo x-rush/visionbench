@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>still-v1-P-T1-02-nb21-fal · VisionBench</title>
+<meta name="description" content="一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、暖米色底、宋体字，3:4 竖版"/>
+<link rel="stylesheet" href="assets/style.css"/>
+</head>
+<body>
+<header><div class="hd">
+  <div class="brand">Vision<span>Bench</span></div>
+  <div class="badges"><span class="badge pilot">pilot</span><span class="badge live">3 families</span><span class="badge">30 runs</span></div>
+  <nav><a href="index.html">总览</a><a href="leaderboard.html" aria-current="page">榜单</a><a href="gallery.html">作品墙</a><a href="compare.html">对比</a><a href="method.html">方法</a></nav>
+</div></header>
+<main>
+<div class="wrap" style="padding-top:30px">
+      <div class="eyebrow">run 证据 · T1 · P-T1-02</div>
+      <h1 style="font-size:clamp(20px,2.4vw,28px)">一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、…</h1>
+      <div class="detail">
+        <div>
+          <a href="artifacts/still-v1-P-T1-02-nb21-fal-full.jpg" data-lightbox="artifacts/still-v1-P-T1-02-nb21-fal-full.jpg" data-caption="still-v1-P-T1-02-nb21-fal">
+            <img src="artifacts/still-v1-P-T1-02-nb21-fal-full.jpg" alt="still-v1-P-T1-02-nb21-fal" style="width:100%;border-radius:12px;border:1px solid var(--line)"/>
+          </a>
+          <p class="small" style="margin-top:8px">点图放大 · <a href="artifacts/still-v1-P-T1-02-nb21-fal-full.jpg" download>下载 1600px 版</a> · 原始文件 still-v1-P-T1-02-nb21-fal.png（1573KB，可由 runner 重建）</p>
+        </div>
+        <div>
+          <div class="card">
+            <div class="eyebrow">模型</div>
+            <div style="font-size:17px;font-weight:700">Nano Banana 2.1<span class="prov">fal</span></div>
+            <div class="kv" style="margin-top:12px">
+              <b>专家分</b><span><b>5.00</b> / 5</span>
+              <b>成本</b><span>$0.0578 <span class="small">(实扣)</span></span>
+              <b>耗时</b><span>41.7s</span>
+              <b>画幅</b><span>896×1200</span>
+              <b>请求画幅</b><span>3:4（偏差 0.4%）</span>
+              <b>文字覆盖</b><span>80%</span>
+              <b>CER</b><span>0.000</span>
+              <b>边缘密度</b><span>1403.02 <span class="small">（768px 归一化；随内容变化，不作画质用）</span></span>
+              <b>SHA256</b><span class="mono small">cc2689b1978c6067…</span>
+            </div>
+          </div>
+          <div class="card" style="margin-top:14px">
+            <div class="eyebrow">专家 rubric</div>
+            <div class="kv">
+              <b>文字准确</b><span>5 / 5</span>
+              <b>指令遵循</b><span>5 / 5</span>
+              <b>审美</b><span>5 / 5</span>
+              <b>崩坏</b><span>5 / 5</span>
+            </div>
+            <div class="note" style="margin-top:10px">竖排书法体 + 柳枝梅花 + 印章，风格与内容高度契合；OCR 无法识别书法竖排</div>
+            <div class="small" style="margin-top:6px">单人多模态复核 · 非独立盲评（见 <a href="method.html">方法</a>）</div>
+          </div>
+        </div>
+      </div>
+
+      <h2>Prompt（可复制）</h2>
+      <pre>一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、暖米色底、宋体字，3:4 竖版</pre>
+      <h2>文字核对（OCR）</h2><div class="card"><table><thead><tr><th>期望文案</th><th>判定</th><th>最接近的 OCR 行</th></tr></thead><tbody><tr><td class="mono">春风十里不如你</td>
+      <td><span class="tag warn">OCR 未覆盖</span></td>
+      <td class="mono small">春</td></tr><tr><td class="mono">杭州</td>
+      <td><span class="tag ok">读到且正确</span></td>
+      <td class="mono small">春</td></tr><tr><td class="mono">2026</td>
+      <td><span class="tag ok">读到且正确</span></td>
+      <td class="mono small">春</td></tr><tr><td class="mono">春季展</td>
+      <td><span class="tag ok">读到且正确</span></td>
+      <td class="mono small">春</td></tr><tr><td class="mono">西湖美术馆</td>
+      <td><span class="tag ok">读到且正确</span></td>
+      <td class="mono small">春</td></tr></tbody></table></div>
+      <h2>失败标记</h2><div class="card"><span class="tag warn">OCR-UNCOVERED</span></div>
+      <h2>复跑</h2>
+      <pre>node bench/runner.mjs --prompt P-T1-02 --only nb21-fal</pre>
+    </div>
+</main>
+<footer><div class="wrap">
+  <div>VisionBench · 生成于 2026-12-14 01:17 UTC · 套件 still-v1</div>
+  <div>每族仅 4 条 prompt × 1 张图，样本量不足以给出统计显著性结论；CI 与 BT 拟合留待扩样后启用。 · <a href="method.html">方法与局限</a></div>
+</div></footer>
+<div id="lb"><span class="x">×</span><img alt=""/><div class="cap"></div></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

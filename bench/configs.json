@@ -1,0 +1,45 @@
+{
+  "note": "每个 config = 一个模型×通道组合；分辨率统一 1K（成本可控），不做重试择优。gpt2 无 aspect_ratio，改用 --size。",
+  "configs": [
+    {
+      "id": "nb21-fal",
+      "model": "nb21",
+      "provider": "fal",
+      "extra": []
+    },
+    {
+      "id": "nb21-replicate",
+      "model": "nb21",
+      "provider": "replicate",
+      "extra": []
+    },
+    {
+      "id": "grok2-replicate",
+      "model": "grok2",
+      "provider": "replicate",
+      "extra": []
+    },
+    {
+      "id": "gpt2-fal",
+      "model": "gpt2",
+      "provider": "fal",
+      "extra": [
+        "--quality",
+        "medium"
+      ],
+      "size_map": {
+        "3:4": "1024x1536",
+        "1:1": "1024x1024"
+      }
+    },
+    {
+      "id": "flare-replicate",
+      "model": "flare",
+      "provider": "replicate",
+      "extra": [
+        "--quality",
+        "high"
+      ]
+    }
+  ]
+}

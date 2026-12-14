@@ -1,0 +1,24 @@
+{
+  "run_id": "still-v1-P-T3-01-gpt2-fal",
+  "auto": {
+    "text_coverage": null,
+    "text_cer": null,
+    "text_metric_reliable": null,
+    "text_unread_items": 0,
+    "aspect_dev": 0,
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1888137,
+    "sharpness": 1038.93,
+    "brightness": 55.47,
+    "contrast": 57.36,
+    "saturation": 0.182
+  },
+  "ocr_lines": 3,
+  "text_detail": null,
+  "expected_text": [],
+  "ocr_text": "生軍\n生電\n円",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

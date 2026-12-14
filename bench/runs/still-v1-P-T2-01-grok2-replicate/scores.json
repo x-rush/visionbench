@@ -1,0 +1,24 @@
+{
+  "run_id": "still-v1-P-T2-01-grok2-replicate",
+  "auto": {
+    "text_coverage": null,
+    "text_cer": null,
+    "text_metric_reliable": null,
+    "text_unread_items": 0,
+    "aspect_dev": 0,
+    "width": 1024,
+    "height": 1024,
+    "bytes": 389338,
+    "sharpness": 521.87,
+    "brightness": 82.43,
+    "contrast": 61.22,
+    "saturation": 0.166
+  },
+  "ocr_lines": 12,
+  "text_detail": null,
+  "expected_text": [],
+  "ocr_text": "旧信\nThe lerat fae lammnce\nfae lane le te\nCatrr\nOualoe110m\nThe ferat trns lamsnse\nTecinge foe Care Le the\nCeres & hasies fons langie\nThe herae foie Kamrese\nfas Cace Ke the\nteingh h lass lon Kont ihe\nCoeas",
+  "failures": [],
+  "judges": [],
+  "human": null
+}

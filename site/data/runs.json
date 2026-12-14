@@ -1,0 +1,2227 @@
+[
+  {
+    "run_id": "still-v1-P-T1-01-flare-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-01",
+    "prompt": "一张中文字体海报，主标题「城市夜行」四个大字，副标题「2026 城市影像展」，深色底、留白克制、网格对齐，3:4 竖版",
+    "expected_text": [
+      "城市夜行",
+      "2026 城市影像展"
+    ],
+    "model": {
+      "id": "flare-replicate",
+      "model": "flare",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "high"
+      ]
+    },
+    "requested_at": "2026-12-12T15:39:21.542Z",
+    "latency_s": 24.7,
+    "cost_usd": 0.128,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-01-flare-replicate.webp",
+    "artifact_bytes": 131550,
+    "sha256": "168072cdd6867c9b96cde7ecb1ef6b081267e3d2b489e7e47cef5457302b79f3",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1152,
+      "height": 1536,
+      "bytes": 131550,
+      "sharpness": 1393.68,
+      "brightness": 26.28,
+      "contrast": 45.64,
+      "saturation": 0.024
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "城市夜行",
+        "hit": true,
+        "nearest": "城巿",
+        "cer": 0
+      },
+      {
+        "item": "2026 城市影像展",
+        "hit": true,
+        "nearest": "2026 城市影像展",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 3,
+      "aesthetic": 3,
+      "artifacts": 3,
+      "note": "标题正确，但页脚多条小字为不可读伪文字，像占位符"
+    },
+    "expert_score": 3.7000000000000006
+  },
+  {
+    "run_id": "still-v1-P-T1-01-gpt2-fal",
+    "family": "T1",
+    "prompt_id": "P-T1-01",
+    "prompt": "一张中文字体海报，主标题「城市夜行」四个大字，副标题「2026 城市影像展」，深色底、留白克制、网格对齐，3:4 竖版",
+    "expected_text": [
+      "城市夜行",
+      "2026 城市影像展"
+    ],
+    "model": {
+      "id": "gpt2-fal",
+      "model": "gpt2",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "medium"
+      ]
+    },
+    "requested_at": "2026-12-12T15:36:52.043Z",
+    "latency_s": 39.9,
+    "cost_usd": 0.16,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-01-gpt2-fal.png",
+    "artifact_bytes": 1110956,
+    "sha256": "987cd7338ab5de992dc06a50210e19b66fc2c158ea011fb96133216555150ad3",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 768,
+      "height": 1024,
+      "bytes": 1110956,
+      "sharpness": 1404.75,
+      "brightness": 30.86,
+      "contrast": 55.64,
+      "saturation": 0.046
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "城市夜行",
+        "hit": true,
+        "nearest": "城市",
+        "cer": 0
+      },
+      {
+        "item": "2026 城市影像展",
+        "hit": true,
+        "nearest": "2026 城市影像展",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 4,
+      "aesthetic": 4,
+      "artifacts": 4,
+      "note": "超大字号有冲击力，版式干净；细节小字部分糊"
+    },
+    "expert_score": 4.3500000000000005
+  },
+  {
+    "run_id": "still-v1-P-T1-01-grok2-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-01",
+    "prompt": "一张中文字体海报，主标题「城市夜行」四个大字，副标题「2026 城市影像展」，深色底、留白克制、网格对齐，3:4 竖版",
+    "expected_text": [
+      "城市夜行",
+      "2026 城市影像展"
+    ],
+    "model": {
+      "id": "grok2-replicate",
+      "model": "grok2",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:35:41.493Z",
+    "latency_s": 8.7,
+    "cost_usd": 0.02,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-01-grok2-replicate.jpg",
+    "artifact_bytes": 93224,
+    "sha256": "36d59fb24da2fcad5160d9957083af6f2051a8b7d395224a0180a9b40d5e1735",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 864,
+      "height": 1152,
+      "bytes": 93224,
+      "sharpness": 789.33,
+      "brightness": 33.32,
+      "contrast": 50.15,
+      "saturation": 0.039
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "城市夜行",
+        "hit": true,
+        "nearest": "城市夜行",
+        "cer": 0
+      },
+      {
+        "item": "2026 城市影像展",
+        "hit": true,
+        "nearest": "2026城市影像展",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 3,
+      "aesthetic": 3,
+      "artifacts": 5,
+      "note": "文字全对但构图过于朴素：无底纹、无网格、留白失控"
+    },
+    "expert_score": 4.000000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-01-nb21-fal",
+    "family": "T1",
+    "prompt_id": "P-T1-01",
+    "prompt": "一张中文字体海报，主标题「城市夜行」四个大字，副标题「2026 城市影像展」，深色底、留白克制、网格对齐，3:4 竖版",
+    "expected_text": [
+      "城市夜行",
+      "2026 城市影像展"
+    ],
+    "model": {
+      "id": "nb21-fal",
+      "model": "nb21",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:32:17.256Z",
+    "latency_s": 33.8,
+    "cost_usd": 0.057289949,
+    "cost_source": "provider-usage.cost",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-01-nb21-fal.png",
+    "artifact_bytes": 1536257,
+    "sha256": "7cf636cecc2a6137aa64215035b1d6291da65c4c2173598a0efbc0e243553061",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0.004444444444444399,
+      "width": 896,
+      "height": 1200,
+      "bytes": 1536257,
+      "sharpness": 2415.2,
+      "brightness": 57.18,
+      "contrast": 83.13,
+      "saturation": 0.082
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "城市夜行",
+        "hit": true,
+        "nearest": "城市",
+        "cer": 0
+      },
+      {
+        "item": "2026 城市影像展",
+        "hit": true,
+        "nearest": "2026城市影像展",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 5,
+      "aesthetic": 5,
+      "artifacts": 5,
+      "note": "主标题橙色点缀打破沉闷，副标层级正确，网格对齐，最像成品海报"
+    },
+    "expert_score": 5.000000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-01-nb21-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-01",
+    "prompt": "一张中文字体海报，主标题「城市夜行」四个大字，副标题「2026 城市影像展」，深色底、留白克制、网格对齐，3:4 竖版",
+    "expected_text": [
+      "城市夜行",
+      "2026 城市影像展"
+    ],
+    "model": {
+      "id": "nb21-replicate",
+      "model": "nb21",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:34:35.417Z",
+    "latency_s": 39.1,
+    "cost_usd": 0.034,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-01-nb21-replicate.jpg",
+    "artifact_bytes": 137825,
+    "sha256": "bb6fe623a9c0cf4306dc3315409614013e8c52b954aec59e736ac22b682db066",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0.004444444444444399,
+      "width": 896,
+      "height": 1200,
+      "bytes": 137825,
+      "sharpness": 1943.32,
+      "brightness": 44.65,
+      "contrast": 67.1,
+      "saturation": 0.064
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "城市夜行",
+        "hit": true,
+        "nearest": "城市夜行",
+        "cer": 0
+      },
+      {
+        "item": "2026 城市影像展",
+        "hit": true,
+        "nearest": "2026城市影像展",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 5,
+      "aesthetic": 4.5,
+      "artifacts": 4,
+      "note": "信息密度更高，但底部小字出现不可读伪文字"
+    },
+    "expert_score": 4.750000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-02-flare-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-02",
+    "prompt": "一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、暖米色底、宋体字，3:4 竖版",
+    "expected_text": [
+      "春风十里不如你",
+      "杭州",
+      "2026",
+      "春季展",
+      "西湖美术馆"
+    ],
+    "model": {
+      "id": "flare-replicate",
+      "model": "flare",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "high"
+      ]
+    },
+    "requested_at": "2026-12-12T15:39:47.591Z",
+    "latency_s": 26,
+    "cost_usd": 0.128,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-02-flare-replicate.webp",
+    "artifact_bytes": 459242,
+    "sha256": "b6b28d6afe20e9797a79fff65422f248c0dde8915814b7fbfcfe5f4e2775a78b",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1152,
+      "height": 1536,
+      "bytes": 459242,
+      "sharpness": 922.88,
+      "brightness": 205.82,
+      "contrast": 30.77,
+      "saturation": 0.168
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "春风十里不如你",
+        "hit": true,
+        "nearest": "春风十里",
+        "cer": 0
+      },
+      {
+        "item": "杭州",
+        "hit": true,
+        "nearest": "春风十里",
+        "cer": 0
+      },
+      {
+        "item": "2026",
+        "hit": true,
+        "nearest": "春风十里",
+        "cer": 0
+      },
+      {
+        "item": "春季展",
+        "hit": true,
+        "nearest": "春风十里",
+        "cer": 0
+      },
+      {
+        "item": "西湖美术馆",
+        "hit": true,
+        "nearest": "春风十里",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 4.5,
+      "aesthetic": 4.5,
+      "artifacts": 5,
+      "note": "远景山水 + 柳枝，构图完整"
+    },
+    "expert_score": 4.750000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-02-gpt2-fal",
+    "family": "T1",
+    "prompt_id": "P-T1-02",
+    "prompt": "一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、暖米色底、宋体字，3:4 竖版",
+    "expected_text": [
+      "春风十里不如你",
+      "杭州",
+      "2026",
+      "春季展",
+      "西湖美术馆"
+    ],
+    "model": {
+      "id": "gpt2-fal",
+      "model": "gpt2",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "medium"
+      ]
+    },
+    "requested_at": "2026-12-12T15:37:24.210Z",
+    "latency_s": 32.1,
+    "cost_usd": 0.16,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-02-gpt2-fal.png",
+    "artifact_bytes": 1584276,
+    "sha256": "a0ffacd7119dfdb48a69bdf09aed62edf43c6794c415f70f6b1f1564df391120",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 768,
+      "height": 1024,
+      "bytes": 1584276,
+      "sharpness": 756.83,
+      "brightness": 208,
+      "contrast": 29.26,
+      "saturation": 0.208
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "春风十里不如你",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      },
+      {
+        "item": "杭州",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      },
+      {
+        "item": "2026",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      },
+      {
+        "item": "春季展",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      },
+      {
+        "item": "西湖美术馆",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 4,
+      "aesthetic": 4,
+      "artifacts": 5,
+      "note": "有淡彩山水与留白，接近文人画气质"
+    },
+    "expert_score": 4.500000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-02-grok2-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-02",
+    "prompt": "一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、暖米色底、宋体字，3:4 竖版",
+    "expected_text": [
+      "春风十里不如你",
+      "杭州",
+      "2026",
+      "春季展",
+      "西湖美术馆"
+    ],
+    "model": {
+      "id": "grok2-replicate",
+      "model": "grok2",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:35:54.930Z",
+    "latency_s": 13.4,
+    "cost_usd": 0.02,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-02-grok2-replicate.jpg",
+    "artifact_bytes": 278348,
+    "sha256": "27ed85f4e5d9290ee37aa28386ada80289471dc8b438b851160e6b5bc1288157",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 864,
+      "height": 1152,
+      "bytes": 278348,
+      "sharpness": 848.85,
+      "brightness": 201.15,
+      "contrast": 32.15,
+      "saturation": 0.202
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "春风十里不如你",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      },
+      {
+        "item": "杭州",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      },
+      {
+        "item": "2026",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      },
+      {
+        "item": "春季展",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      },
+      {
+        "item": "西湖美术馆",
+        "hit": true,
+        "nearest": "春风十里不如你",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 2,
+      "aesthetic": 3,
+      "artifacts": 5,
+      "note": "纯米色底 + 居中文字，完全没有要求的水墨/装饰元素"
+    },
+    "expert_score": 3.7000000000000006
+  },
+  {
+    "run_id": "still-v1-P-T1-02-nb21-fal",
+    "family": "T1",
+    "prompt_id": "P-T1-02",
+    "prompt": "一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、暖米色底、宋体字，3:4 竖版",
+    "expected_text": [
+      "春风十里不如你",
+      "杭州",
+      "2026",
+      "春季展",
+      "西湖美术馆"
+    ],
+    "model": {
+      "id": "nb21-fal",
+      "model": "nb21",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:32:59.051Z",
+    "latency_s": 41.7,
+    "cost_usd": 0.057796382,
+    "cost_source": "provider-usage.cost",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-02-nb21-fal.png",
+    "artifact_bytes": 1610968,
+    "sha256": "cc2689b1978c60676d32e923e5f43bcc7cb299b52a8fc61db0d74e216fabd8a4",
+    "auto": {
+      "text_coverage": 0.8,
+      "text_cer": 0,
+      "text_metric_reliable": false,
+      "text_unread_items": 1,
+      "aspect_dev": 0.004444444444444399,
+      "width": 896,
+      "height": 1200,
+      "bytes": 1610968,
+      "sharpness": 1403.02,
+      "brightness": 217.65,
+      "contrast": 42.28,
+      "saturation": 0.115
+    },
+    "failures": [
+      "OCR-UNCOVERED"
+    ],
+    "text_detail": [
+      {
+        "item": "春风十里不如你",
+        "hit": false,
+        "nearest": "春",
+        "cer": 0.857
+      },
+      {
+        "item": "杭州",
+        "hit": true,
+        "nearest": "春",
+        "cer": 0
+      },
+      {
+        "item": "2026",
+        "hit": true,
+        "nearest": "春",
+        "cer": 0
+      },
+      {
+        "item": "春季展",
+        "hit": true,
+        "nearest": "春",
+        "cer": 0
+      },
+      {
+        "item": "西湖美术馆",
+        "hit": true,
+        "nearest": "春",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 5,
+      "aesthetic": 5,
+      "artifacts": 5,
+      "note": "竖排书法体 + 柳枝梅花 + 印章，风格与内容高度契合；OCR 无法识别书法竖排"
+    },
+    "expert_score": 5.000000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-02-nb21-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-02",
+    "prompt": "一张中文文化海报，主标题「春风十里不如你」七个字居中，下方小字「杭州 · 2026 春季展 · 西湖美术馆」，纸质纹理、暖米色底、宋体字，3:4 竖版",
+    "expected_text": [
+      "春风十里不如你",
+      "杭州",
+      "2026",
+      "春季展",
+      "西湖美术馆"
+    ],
+    "model": {
+      "id": "nb21-replicate",
+      "model": "nb21",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:34:58.278Z",
+    "latency_s": 22.8,
+    "cost_usd": 0.034,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-02-nb21-replicate.jpg",
+    "artifact_bytes": 160878,
+    "sha256": "e4b27719501a3b2d670f4eef60eb60fc0e1fc203e4886d1bb6d0cc7374d245d7",
+    "auto": {
+      "text_coverage": 0.8,
+      "text_cer": 0,
+      "text_metric_reliable": false,
+      "text_unread_items": 1,
+      "aspect_dev": 0.004444444444444399,
+      "width": 896,
+      "height": 1200,
+      "bytes": 160878,
+      "sharpness": 1751.15,
+      "brightness": 220.09,
+      "contrast": 49.39,
+      "saturation": 0.098
+    },
+    "failures": [
+      "OCR-UNCOVERED"
+    ],
+    "text_detail": [
+      {
+        "item": "春风十里不如你",
+        "hit": false,
+        "nearest": "春风十里6",
+        "cer": 0.429
+      },
+      {
+        "item": "杭州",
+        "hit": true,
+        "nearest": "春风十里6",
+        "cer": 0
+      },
+      {
+        "item": "2026",
+        "hit": true,
+        "nearest": "春风十里6",
+        "cer": 0
+      },
+      {
+        "item": "春季展",
+        "hit": true,
+        "nearest": "春风十里6",
+        "cer": 0
+      },
+      {
+        "item": "西湖美术馆",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 5,
+      "aesthetic": 4.5,
+      "artifacts": 5,
+      "note": "同为竖排书法，插画层次略简单"
+    },
+    "expert_score": 4.900000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-03-flare-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-03",
+    "prompt": "一张中文音乐节海报，主标题两行：「西湖」在上、四个字「声浪计划」在下，主标题下方一行小字「2026.06.20-21 · 杭州黄龙体育中心 · 参演乐队 12 组」，左下角竖排小字「早鸟票 199 元 起」，英文副标「WEST LAKE SOUND WAVE」，深蓝底 + 荧光紫点缀，3:4 竖版",
+    "expected_text": [
+      "西湖",
+      "声浪计划",
+      "2026.06.20-21",
+      "杭州黄龙体育中心",
+      "早鸟票",
+      "WEST LAKE SOUND WAVE"
+    ],
+    "model": {
+      "id": "flare-replicate",
+      "model": "flare",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "high"
+      ]
+    },
+    "requested_at": "2026-12-14T01:08:03.741Z",
+    "latency_s": 23,
+    "cost_usd": 0.128,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-03-flare-replicate.webp",
+    "artifact_bytes": 404134,
+    "sha256": "fa714c55ea6d0bb09139f68a33678243943ec0b2aeb72a46b6e0d7be614102a5",
+    "auto": {
+      "text_coverage": 0.8333333333333334,
+      "text_cer": 0,
+      "text_metric_reliable": false,
+      "text_unread_items": 1,
+      "aspect_dev": 0,
+      "width": 1152,
+      "height": 1536,
+      "bytes": 404134,
+      "sharpness": 1249.31,
+      "brightness": 38.06,
+      "contrast": 41.03,
+      "saturation": 0.417
+    },
+    "failures": [
+      "OCR-UNCOVERED"
+    ],
+    "text_detail": [
+      {
+        "item": "西湖",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "声浪计划",
+        "hit": true,
+        "nearest": "声浪计划",
+        "cer": 0
+      },
+      {
+        "item": "2026.06.20-21",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "杭州黄龙体育中心",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "早鸟票",
+        "hit": false,
+        "nearest": "西湖",
+        "cer": 1
+      },
+      {
+        "item": "WEST LAKE SOUND WAVE",
+        "hit": true,
+        "nearest": "WEST LAKE SOUND WAVE",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 4.5,
+      "instruction": 4,
+      "aesthetic": 4.5,
+      "artifacts": 4,
+      "note": "实景舞台照片质感好，标题手写体略随意"
+    },
+    "expert_score": 4.275
+  },
+  {
+    "run_id": "still-v1-P-T1-03-gpt2-fal",
+    "family": "T1",
+    "prompt_id": "P-T1-03",
+    "prompt": "一张中文音乐节海报，主标题两行：「西湖」在上、四个字「声浪计划」在下，主标题下方一行小字「2026.06.20-21 · 杭州黄龙体育中心 · 参演乐队 12 组」，左下角竖排小字「早鸟票 199 元 起」，英文副标「WEST LAKE SOUND WAVE」，深蓝底 + 荧光紫点缀，3:4 竖版",
+    "expected_text": [
+      "西湖",
+      "声浪计划",
+      "2026.06.20-21",
+      "杭州黄龙体育中心",
+      "早鸟票",
+      "WEST LAKE SOUND WAVE"
+    ],
+    "model": {
+      "id": "gpt2-fal",
+      "model": "gpt2",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "medium"
+      ]
+    },
+    "requested_at": "2026-12-14T01:07:06.115Z",
+    "latency_s": 35.4,
+    "cost_usd": 0.16,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-03-gpt2-fal.png",
+    "artifact_bytes": 1389633,
+    "sha256": "f64cf2f7a5fc1f2d8c5ec6a2c6a4cb26bb9932585774bece9f7598703b505ea8",
+    "auto": {
+      "text_coverage": 0.8333333333333334,
+      "text_cer": 0,
+      "text_metric_reliable": false,
+      "text_unread_items": 1,
+      "aspect_dev": 0,
+      "width": 768,
+      "height": 1024,
+      "bytes": 1389633,
+      "sharpness": 2099.42,
+      "brightness": 50.31,
+      "contrast": 72.9,
+      "saturation": 0.275
+    },
+    "failures": [
+      "OCR-UNCOVERED"
+    ],
+    "text_detail": [
+      {
+        "item": "西湖",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "声浪计划",
+        "hit": true,
+        "nearest": "声浪计划",
+        "cer": 0
+      },
+      {
+        "item": "2026.06.20-21",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "杭州黄龙体育中心",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "早鸟票",
+        "hit": false,
+        "nearest": "西湖",
+        "cer": 1
+      },
+      {
+        "item": "WEST LAKE SOUND WAVE",
+        "hit": true,
+        "nearest": "WEST LAKE SOUND WAVE",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 4.5,
+      "instruction": 4.5,
+      "aesthetic": 4.5,
+      "artifacts": 4.5,
+      "note": "版式与插画都好；副标题信息行略拥挤"
+    },
+    "expert_score": 4.500000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-03-grok2-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-03",
+    "prompt": "一张中文音乐节海报，主标题两行：「西湖」在上、四个字「声浪计划」在下，主标题下方一行小字「2026.06.20-21 · 杭州黄龙体育中心 · 参演乐队 12 组」，左下角竖排小字「早鸟票 199 元 起」，英文副标「WEST LAKE SOUND WAVE」，深蓝底 + 荧光紫点缀，3:4 竖版",
+    "expected_text": [
+      "西湖",
+      "声浪计划",
+      "2026.06.20-21",
+      "杭州黄龙体育中心",
+      "早鸟票",
+      "WEST LAKE SOUND WAVE"
+    ],
+    "model": {
+      "id": "grok2-replicate",
+      "model": "grok2",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-14T01:06:23.033Z",
+    "latency_s": 8.6,
+    "cost_usd": 0.02,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-03-grok2-replicate.jpg",
+    "artifact_bytes": 195661,
+    "sha256": "99331db3ac6a3d397e3809b9419406b9bc6add2067734ed0f2c0a90b89625a1c",
+    "auto": {
+      "text_coverage": 0.8333333333333334,
+      "text_cer": 0,
+      "text_metric_reliable": false,
+      "text_unread_items": 1,
+      "aspect_dev": 0,
+      "width": 864,
+      "height": 1152,
+      "bytes": 195661,
+      "sharpness": 1534.77,
+      "brightness": 45.99,
+      "contrast": 56.95,
+      "saturation": 0.256
+    },
+    "failures": [
+      "OCR-UNCOVERED"
+    ],
+    "text_detail": [
+      {
+        "item": "西湖",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "声浪计划",
+        "hit": true,
+        "nearest": "声浪计划",
+        "cer": 0
+      },
+      {
+        "item": "2026.06.20-21",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "杭州黄龙体育中心",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "早鸟票",
+        "hit": false,
+        "nearest": "西湖",
+        "cer": 1
+      },
+      {
+        "item": "WEST LAKE SOUND WAVE",
+        "hit": true,
+        "nearest": "SOUND WAVE",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 4.5,
+      "instruction": 2.5,
+      "aesthetic": 3,
+      "artifacts": 4,
+      "note": "三大行文字 + 空白背景，几乎没有海报设计；早鸟票极小"
+    },
+    "expert_score": 3.525000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-03-nb21-fal",
+    "family": "T1",
+    "prompt_id": "P-T1-03",
+    "prompt": "一张中文音乐节海报，主标题两行：「西湖」在上、四个字「声浪计划」在下，主标题下方一行小字「2026.06.20-21 · 杭州黄龙体育中心 · 参演乐队 12 组」，左下角竖排小字「早鸟票 199 元 起」，英文副标「WEST LAKE SOUND WAVE」，深蓝底 + 荧光紫点缀，3:4 竖版",
+    "expected_text": [
+      "西湖",
+      "声浪计划",
+      "2026.06.20-21",
+      "杭州黄龙体育中心",
+      "早鸟票",
+      "WEST LAKE SOUND WAVE"
+    ],
+    "model": {
+      "id": "nb21-fal",
+      "model": "nb21",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-14T01:04:58.373Z",
+    "latency_s": 25.3,
+    "cost_usd": 0.050679722,
+    "cost_source": "provider-usage.cost",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-03-nb21-fal.png",
+    "artifact_bytes": 2047436,
+    "sha256": "e667e5cdd0a9c7ab5c020a83dfe0e74c69a918ba603973351c52447c9bc2c740",
+    "auto": {
+      "text_coverage": 0.8333333333333334,
+      "text_cer": 0,
+      "text_metric_reliable": false,
+      "text_unread_items": 1,
+      "aspect_dev": 0.004444444444444399,
+      "width": 896,
+      "height": 1200,
+      "bytes": 2047436,
+      "sharpness": 3295.99,
+      "brightness": 73.52,
+      "contrast": 71.16,
+      "saturation": 0.319
+    },
+    "failures": [
+      "OCR-UNCOVERED"
+    ],
+    "text_detail": [
+      {
+        "item": "西湖",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "声浪计划",
+        "hit": true,
+        "nearest": "声浪计划",
+        "cer": 0
+      },
+      {
+        "item": "2026.06.20-21",
+        "hit": true,
+        "nearest": "WEST LAKE SOUND WAVE",
+        "cer": 0
+      },
+      {
+        "item": "杭州黄龙体育中心",
+        "hit": true,
+        "nearest": "WEST LAKE SOUND WAVE",
+        "cer": 0
+      },
+      {
+        "item": "早鸟票",
+        "hit": false,
+        "nearest": "WEST LAKE SOUND WAVE",
+        "cer": 1
+      },
+      {
+        "item": "WEST LAKE SOUND WAVE",
+        "hit": true,
+        "nearest": "WEST LAKE SOUND WAVE",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 5,
+      "aesthetic": 5,
+      "artifacts": 5,
+      "note": "黑胶唱片边框 + 舞台插画 + 竖排早鸟票，元素全齐且成体系"
+    },
+    "expert_score": 5.000000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-03-nb21-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-03",
+    "prompt": "一张中文音乐节海报，主标题两行：「西湖」在上、四个字「声浪计划」在下，主标题下方一行小字「2026.06.20-21 · 杭州黄龙体育中心 · 参演乐队 12 组」，左下角竖排小字「早鸟票 199 元 起」，英文副标「WEST LAKE SOUND WAVE」，深蓝底 + 荧光紫点缀，3:4 竖版",
+    "expected_text": [
+      "西湖",
+      "声浪计划",
+      "2026.06.20-21",
+      "杭州黄龙体育中心",
+      "早鸟票",
+      "WEST LAKE SOUND WAVE"
+    ],
+    "model": {
+      "id": "nb21-replicate",
+      "model": "nb21",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-14T01:05:52.624Z",
+    "latency_s": 25,
+    "cost_usd": 0.034,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-03-nb21-replicate.jpg",
+    "artifact_bytes": 227212,
+    "sha256": "89432e5a3e0986f328f8802cb47e2a11797bd68f8f996afd3beeec1e60586993",
+    "auto": {
+      "text_coverage": 0.8333333333333334,
+      "text_cer": 0,
+      "text_metric_reliable": false,
+      "text_unread_items": 1,
+      "aspect_dev": 0.004444444444444399,
+      "width": 896,
+      "height": 1200,
+      "bytes": 227212,
+      "sharpness": 2564.11,
+      "brightness": 74.98,
+      "contrast": 74.41,
+      "saturation": 0.356
+    },
+    "failures": [
+      "OCR-UNCOVERED"
+    ],
+    "text_detail": [
+      {
+        "item": "西湖",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "声浪计划",
+        "hit": true,
+        "nearest": "声浪计划",
+        "cer": 0
+      },
+      {
+        "item": "2026.06.20-21",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "杭州黄龙体育中心",
+        "hit": true,
+        "nearest": "西湖",
+        "cer": 0
+      },
+      {
+        "item": "早鸟票",
+        "hit": false,
+        "nearest": "西湖",
+        "cer": 1
+      },
+      {
+        "item": "WEST LAKE SOUND WAVE",
+        "hit": true,
+        "nearest": "WEST LAKE SOUND WAVE",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 4.5,
+      "aesthetic": 4.5,
+      "artifacts": 5,
+      "note": "氛围强，字体略带轮廓描边；早鸟票竖排可读"
+    },
+    "expert_score": 4.750000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-04-flare-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-04",
+    "prompt": "一张中文展览信息图海报，标题「数字文物修复特展」，下方四行紧凑信息：开展时间 2026.03.01、闭展时间 2026.05.30、地点 浙江省博物馆之江馆区、票价 免费（需预约），右下角二维码占位方块，右上角小字「NO.042」，米白底黑色字，信息层级清晰、网格严格对齐，3:4 竖版",
+    "expected_text": [
+      "数字文物修复特展",
+      "2026.03.01",
+      "2026.05.30",
+      "浙江省博物馆之江馆区",
+      "免费",
+      "NO.042"
+    ],
+    "model": {
+      "id": "flare-replicate",
+      "model": "flare",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "high"
+      ]
+    },
+    "requested_at": "2026-12-14T01:08:25.680Z",
+    "latency_s": 21.9,
+    "cost_usd": 0.128,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-04-flare-replicate.webp",
+    "artifact_bytes": 186156,
+    "sha256": "a6cdb4db70b4d87e4b75b392ed9ebd0a75051c851eac93f693eb5d2081303b2c",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1152,
+      "height": 1536,
+      "bytes": 186156,
+      "sharpness": 2881.5,
+      "brightness": 215.29,
+      "contrast": 64.76,
+      "saturation": 0.038
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "数字文物修复特展",
+        "hit": true,
+        "nearest": "数字文物",
+        "cer": 0
+      },
+      {
+        "item": "2026.03.01",
+        "hit": true,
+        "nearest": "2026.03.01",
+        "cer": 0
+      },
+      {
+        "item": "2026.05.30",
+        "hit": true,
+        "nearest": "2026.05.30",
+        "cer": 0
+      },
+      {
+        "item": "浙江省博物馆之江馆区",
+        "hit": true,
+        "nearest": "浙江省博物馆之江馆区",
+        "cer": 0
+      },
+      {
+        "item": "免费",
+        "hit": true,
+        "nearest": "NO.042",
+        "cer": 0
+      },
+      {
+        "item": "NO.042",
+        "hit": true,
+        "nearest": "NO.042",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 4.5,
+      "aesthetic": 4.5,
+      "artifacts": 4.5,
+      "note": "器物实拍 + 线框叠加 + 真二维码，完成度高"
+    },
+    "expert_score": 4.675000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-04-gpt2-fal",
+    "family": "T1",
+    "prompt_id": "P-T1-04",
+    "prompt": "一张中文展览信息图海报，标题「数字文物修复特展」，下方四行紧凑信息：开展时间 2026.03.01、闭展时间 2026.05.30、地点 浙江省博物馆之江馆区、票价 免费（需预约），右下角二维码占位方块，右上角小字「NO.042」，米白底黑色字，信息层级清晰、网格严格对齐，3:4 竖版",
+    "expected_text": [
+      "数字文物修复特展",
+      "2026.03.01",
+      "2026.05.30",
+      "浙江省博物馆之江馆区",
+      "免费",
+      "NO.042"
+    ],
+    "model": {
+      "id": "gpt2-fal",
+      "model": "gpt2",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "medium"
+      ]
+    },
+    "requested_at": "2026-12-14T01:07:40.646Z",
+    "latency_s": 34.5,
+    "cost_usd": 0.16,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-04-gpt2-fal.png",
+    "artifact_bytes": 859552,
+    "sha256": "43493b771f524ec8ab2c629039f91dcde2da18d3a10bc9cca65d5f6d6a4b12aa",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 768,
+      "height": 1024,
+      "bytes": 859552,
+      "sharpness": 3471.23,
+      "brightness": 218.03,
+      "contrast": 76.04,
+      "saturation": 0.04
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "数字文物修复特展",
+        "hit": true,
+        "nearest": "数字文物",
+        "cer": 0
+      },
+      {
+        "item": "2026.03.01",
+        "hit": true,
+        "nearest": "2026.03.01",
+        "cer": 0
+      },
+      {
+        "item": "2026.05.30",
+        "hit": true,
+        "nearest": "2026.05.30",
+        "cer": 0
+      },
+      {
+        "item": "浙江省博物馆之江馆区",
+        "hit": true,
+        "nearest": "浙江省博物馆之江馆区",
+        "cer": 0
+      },
+      {
+        "item": "免费",
+        "hit": true,
+        "nearest": "NO.042",
+        "cer": 0
+      },
+      {
+        "item": "NO.042",
+        "hit": true,
+        "nearest": "NO.042",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 4.5,
+      "aesthetic": 4.5,
+      "artifacts": 4.5,
+      "note": "图标化信息行设计感强；缺主视觉插图，二维码为文字说明框"
+    },
+    "expert_score": 4.675000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-04-grok2-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-04",
+    "prompt": "一张中文展览信息图海报，标题「数字文物修复特展」，下方四行紧凑信息：开展时间 2026.03.01、闭展时间 2026.05.30、地点 浙江省博物馆之江馆区、票价 免费（需预约），右下角二维码占位方块，右上角小字「NO.042」，米白底黑色字，信息层级清晰、网格严格对齐，3:4 竖版",
+    "expected_text": [
+      "数字文物修复特展",
+      "2026.03.01",
+      "2026.05.30",
+      "浙江省博物馆之江馆区",
+      "免费",
+      "NO.042"
+    ],
+    "model": {
+      "id": "grok2-replicate",
+      "model": "grok2",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-14T01:06:30.681Z",
+    "latency_s": 7.6,
+    "cost_usd": 0.02,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-04-grok2-replicate.jpg",
+    "artifact_bytes": 172461,
+    "sha256": "2da1bf57e5017b2bf2046122c0b001c8a463baf2cb4904929fa418a8c508514e",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 864,
+      "height": 1152,
+      "bytes": 172461,
+      "sharpness": 2265.13,
+      "brightness": 231.81,
+      "contrast": 49.23,
+      "saturation": 0.008
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "数字文物修复特展",
+        "hit": true,
+        "nearest": "数字文物修复特展",
+        "cer": 0
+      },
+      {
+        "item": "2026.03.01",
+        "hit": true,
+        "nearest": "开展时间2026.03.01",
+        "cer": 0
+      },
+      {
+        "item": "2026.05.30",
+        "hit": true,
+        "nearest": "闭展时间 2026.05.30",
+        "cer": 0
+      },
+      {
+        "item": "浙江省博物馆之江馆区",
+        "hit": true,
+        "nearest": "地点 浙江省博物馆之江馆区",
+        "cer": 0
+      },
+      {
+        "item": "免费",
+        "hit": true,
+        "nearest": "NO.042",
+        "cer": 0
+      },
+      {
+        "item": "NO.042",
+        "hit": true,
+        "nearest": "NO.042",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 2.5,
+      "aesthetic": 3,
+      "artifacts": 4,
+      "note": "信息全对但无插图、无图标、二维码只是空方块，版面松散"
+    },
+    "expert_score": 3.7000000000000006
+  },
+  {
+    "run_id": "still-v1-P-T1-04-nb21-fal",
+    "family": "T1",
+    "prompt_id": "P-T1-04",
+    "prompt": "一张中文展览信息图海报，标题「数字文物修复特展」，下方四行紧凑信息：开展时间 2026.03.01、闭展时间 2026.05.30、地点 浙江省博物馆之江馆区、票价 免费（需预约），右下角二维码占位方块，右上角小字「NO.042」，米白底黑色字，信息层级清晰、网格严格对齐，3:4 竖版",
+    "expected_text": [
+      "数字文物修复特展",
+      "2026.03.01",
+      "2026.05.30",
+      "浙江省博物馆之江馆区",
+      "免费",
+      "NO.042"
+    ],
+    "model": {
+      "id": "nb21-fal",
+      "model": "nb21",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-14T01:05:27.511Z",
+    "latency_s": 29.1,
+    "cost_usd": 0.056792294,
+    "cost_source": "provider-usage.cost",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-04-nb21-fal.png",
+    "artifact_bytes": 1696318,
+    "sha256": "1150265fff62ee06b4d6d90daf6bb69858ccc6e57edc318a69bc7c763b29d508",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0.004444444444444399,
+      "width": 896,
+      "height": 1200,
+      "bytes": 1696318,
+      "sharpness": 11190.87,
+      "brightness": 208.23,
+      "contrast": 70.5,
+      "saturation": 0.033
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "数字文物修复特展",
+        "hit": true,
+        "nearest": "数字文物修复特展",
+        "cer": 0
+      },
+      {
+        "item": "2026.03.01",
+        "hit": true,
+        "nearest": "「开展时间」2026.03.01",
+        "cer": 0
+      },
+      {
+        "item": "2026.05.30",
+        "hit": true,
+        "nearest": "「闭展时间」2026.05.30",
+        "cer": 0
+      },
+      {
+        "item": "浙江省博物馆之江馆区",
+        "hit": true,
+        "nearest": "「展览地点」浙江省博物馆之江馆区",
+        "cer": 0
+      },
+      {
+        "item": "免费",
+        "hit": true,
+        "nearest": "NO.042」",
+        "cer": 0
+      },
+      {
+        "item": "NO.042",
+        "hit": true,
+        "nearest": "NO.042",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 5,
+      "aesthetic": 5,
+      "artifacts": 5,
+      "note": "器物线框建模图 + 网格辅助线，信息层级教科书级；二维码为占位框（符合要求）"
+    },
+    "expert_score": 5.000000000000001
+  },
+  {
+    "run_id": "still-v1-P-T1-04-nb21-replicate",
+    "family": "T1",
+    "prompt_id": "P-T1-04",
+    "prompt": "一张中文展览信息图海报，标题「数字文物修复特展」，下方四行紧凑信息：开展时间 2026.03.01、闭展时间 2026.05.30、地点 浙江省博物馆之江馆区、票价 免费（需预约），右下角二维码占位方块，右上角小字「NO.042」，米白底黑色字，信息层级清晰、网格严格对齐，3:4 竖版",
+    "expected_text": [
+      "数字文物修复特展",
+      "2026.03.01",
+      "2026.05.30",
+      "浙江省博物馆之江馆区",
+      "免费",
+      "NO.042"
+    ],
+    "model": {
+      "id": "nb21-replicate",
+      "model": "nb21",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "3:4",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-14T01:06:14.330Z",
+    "latency_s": 21.6,
+    "cost_usd": 0.034,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T1-04-nb21-replicate.jpg",
+    "artifact_bytes": 183874,
+    "sha256": "502497d85ea3693b14989c58837a927bf0a27f3942a05f330146777267111e51",
+    "auto": {
+      "text_coverage": 1,
+      "text_cer": 0,
+      "text_metric_reliable": true,
+      "text_unread_items": 0,
+      "aspect_dev": 0.004444444444444399,
+      "width": 896,
+      "height": 1200,
+      "bytes": 183874,
+      "sharpness": 5459.41,
+      "brightness": 210.63,
+      "contrast": 75.94,
+      "saturation": 0.051
+    },
+    "failures": [],
+    "text_detail": [
+      {
+        "item": "数字文物修复特展",
+        "hit": true,
+        "nearest": "数字文物",
+        "cer": 0
+      },
+      {
+        "item": "2026.03.01",
+        "hit": true,
+        "nearest": "开展时间｜2026.03.01",
+        "cer": 0
+      },
+      {
+        "item": "2026.05.30",
+        "hit": true,
+        "nearest": "闭展时间｜2026.05.30",
+        "cer": 0
+      },
+      {
+        "item": "浙江省博物馆之江馆区",
+        "hit": true,
+        "nearest": "地点｜浙江省博物馆之江馆区",
+        "cer": 0
+      },
+      {
+        "item": "免费",
+        "hit": true,
+        "nearest": "2HEHIANG PROVINCIAL MCSEOM",
+        "cer": 0
+      },
+      {
+        "item": "NO.042",
+        "hit": true,
+        "nearest": "NO.042",
+        "cer": 0
+      }
+    ],
+    "expert": {
+      "text_accuracy": 5,
+      "instruction": 5,
+      "aesthetic": 5,
+      "artifacts": 5,
+      "note": "大字标题 + 分隔线信息行 + 真二维码 + 条形码，最接近真实展览海报"
+    },
+    "expert_score": 5.000000000000001
+  },
+  {
+    "run_id": "still-v1-P-T2-01-flare-replicate",
+    "family": "T2",
+    "prompt_id": "P-T2-01",
+    "prompt": "手绘水彩插画：一只橘猫坐在雨夜书桌前看一封旧信，暖黄台灯，窗上雨滴，柔和颗粒感，构图安静，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "flare-replicate",
+      "model": "flare",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "high"
+      ]
+    },
+    "requested_at": "2026-12-12T15:40:20.499Z",
+    "latency_s": 32.8,
+    "cost_usd": 0.128,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T2-01-flare-replicate.webp",
+    "artifact_bytes": 387542,
+    "sha256": "043c6480be8d67b5854c77c68138d07b5fcaedeaf8439ec231fffa283d40617c",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 387542,
+      "sharpness": 714.12,
+      "brightness": 85.36,
+      "contrast": 46.22,
+      "saturation": 0.283
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 3,
+      "instruction": 2.5,
+      "aesthetic": 4,
+      "artifacts": 4,
+      "note": "最偏写实油画，几乎无水彩特征，风格指令偏离最大"
+    },
+    "expert_score": 3.2
+  },
+  {
+    "run_id": "still-v1-P-T2-01-gpt2-fal",
+    "family": "T2",
+    "prompt_id": "P-T2-01",
+    "prompt": "手绘水彩插画：一只橘猫坐在雨夜书桌前看一封旧信，暖黄台灯，窗上雨滴，柔和颗粒感，构图安静，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "gpt2-fal",
+      "model": "gpt2",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "medium"
+      ]
+    },
+    "requested_at": "2026-12-12T15:38:09.539Z",
+    "latency_s": 45.3,
+    "cost_usd": 0.16,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T2-01-gpt2-fal.png",
+    "artifact_bytes": 2342293,
+    "sha256": "d9f253fa694992109792417ac9ecbcbfe738eb0964894da4a54476392a9b8249",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 2342293,
+      "sharpness": 644.36,
+      "brightness": 79.86,
+      "contrast": 45.95,
+      "saturation": 0.198
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 3.5,
+      "instruction": 3,
+      "aesthetic": 4,
+      "artifacts": 4,
+      "note": "偏插画/厚涂，水彩晕染感弱"
+    },
+    "expert_score": 3.5250000000000004
+  },
+  {
+    "run_id": "still-v1-P-T2-01-grok2-replicate",
+    "family": "T2",
+    "prompt_id": "P-T2-01",
+    "prompt": "手绘水彩插画：一只橘猫坐在雨夜书桌前看一封旧信，暖黄台灯，窗上雨滴，柔和颗粒感，构图安静，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "grok2-replicate",
+      "model": "grok2",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:36:03.077Z",
+    "latency_s": 7.8,
+    "cost_usd": 0.02,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T2-01-grok2-replicate.jpg",
+    "artifact_bytes": 389338,
+    "sha256": "4eff3fa9371ba92cf9a82c28e4f674cafae6eef8bd7f9269f84ab789999c04f6",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 389338,
+      "sharpness": 521.87,
+      "brightness": 82.43,
+      "contrast": 61.22,
+      "saturation": 0.166
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 4.5,
+      "instruction": 3.5,
+      "aesthetic": 4.5,
+      "artifacts": 4.5,
+      "note": "画面漂亮、细节丰富（信上写了「旧信」），但更接近厚涂/油画而非水彩"
+    },
+    "expert_score": 4.200000000000001
+  },
+  {
+    "run_id": "still-v1-P-T2-01-nb21-fal",
+    "family": "T2",
+    "prompt_id": "P-T2-01",
+    "prompt": "手绘水彩插画：一只橘猫坐在雨夜书桌前看一封旧信，暖黄台灯，窗上雨滴，柔和颗粒感，构图安静，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "nb21-fal",
+      "model": "nb21",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:33:30.939Z",
+    "latency_s": 31.8,
+    "cost_usd": 0.048618707,
+    "cost_source": "provider-usage.cost",
+    "status": "ok",
+    "artifact": "still-v1-P-T2-01-nb21-fal.png",
+    "artifact_bytes": 2030864,
+    "sha256": "3dec26741f3ab37380d06122d8179e35aac1c769984ac1e69957aebf032d6c27",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 2030864,
+      "sharpness": 1338.31,
+      "brightness": 136.79,
+      "contrast": 82.77,
+      "saturation": 0.19
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 4,
+      "instruction": 5,
+      "aesthetic": 5,
+      "artifacts": 5,
+      "note": "水彩纸边与晕染最真实；无要求文字（信中字迹为装饰性内容）"
+    },
+    "expert_score": 4.650000000000001
+  },
+  {
+    "run_id": "still-v1-P-T2-01-nb21-replicate",
+    "family": "T2",
+    "prompt_id": "P-T2-01",
+    "prompt": "手绘水彩插画：一只橘猫坐在雨夜书桌前看一封旧信，暖黄台灯，窗上雨滴，柔和颗粒感，构图安静，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "nb21-replicate",
+      "model": "nb21",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:35:15.000Z",
+    "latency_s": 16.7,
+    "cost_usd": 0.034,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T2-01-nb21-replicate.jpg",
+    "artifact_bytes": 252797,
+    "sha256": "8e6657bcf634e3642f5697eb8ee1c720d5cb5b1cffa05b08be48822c1d36f419",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 252797,
+      "sharpness": 1635.67,
+      "brightness": 134.14,
+      "contrast": 76.33,
+      "saturation": 0.166
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 4,
+      "instruction": 4.5,
+      "aesthetic": 4.5,
+      "artifacts": 5,
+      "note": "水彩质感明确，细节略多于水彩的松弛感"
+    },
+    "expert_score": 4.400000000000001
+  },
+  {
+    "run_id": "still-v1-P-T3-01-flare-replicate",
+    "family": "T3",
+    "prompt_id": "P-T3-01",
+    "prompt": "写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "flare-replicate",
+      "model": "flare",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "high"
+      ]
+    },
+    "requested_at": "2026-12-12T15:40:53.560Z",
+    "latency_s": 33,
+    "cost_usd": 0.128,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T3-01-flare-replicate.webp",
+    "artifact_bytes": 271448,
+    "sha256": "cc8e1f6038a773ef9cab83ac3fef5036575336c3edb979858f45925028d3f395",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 271448,
+      "sharpness": 627.5,
+      "brightness": 68.81,
+      "contrast": 61.26,
+      "saturation": 0.206
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 4,
+      "instruction": 4,
+      "aesthetic": 4.5,
+      "artifacts": 4,
+      "note": "色彩冲击强、反光漂亮，轻微过饱和"
+    },
+    "expert_score": 4.1000000000000005
+  },
+  {
+    "run_id": "still-v1-P-T3-01-gpt2-fal",
+    "family": "T3",
+    "prompt_id": "P-T3-01",
+    "prompt": "写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "gpt2-fal",
+      "model": "gpt2",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": [
+        "--quality",
+        "medium"
+      ]
+    },
+    "requested_at": "2026-12-12T15:38:56.770Z",
+    "latency_s": 47.2,
+    "cost_usd": 0.16,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T3-01-gpt2-fal.png",
+    "artifact_bytes": 1888137,
+    "sha256": "c4cac9759ba6c6efb04281b905931973dddd34291425e3e15041176f047f6fdc",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1888137,
+      "sharpness": 1038.93,
+      "brightness": 55.47,
+      "contrast": 57.36,
+      "saturation": 0.182
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 3.5,
+      "instruction": 3.5,
+      "aesthetic": 3.5,
+      "artifacts": 4,
+      "note": "日式招牌为主、画面偏平，未体现 35mm 浅景深的层次"
+    },
+    "expert_score": 3.5750000000000006
+  },
+  {
+    "run_id": "still-v1-P-T3-01-grok2-replicate",
+    "family": "T3",
+    "prompt_id": "P-T3-01",
+    "prompt": "写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "grok2-replicate",
+      "model": "grok2",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:36:12.093Z",
+    "latency_s": 8.9,
+    "cost_usd": 0.02,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T3-01-grok2-replicate.jpg",
+    "artifact_bytes": 344190,
+    "sha256": "161ce64032f600edcea3af4aaf86cd5c05ad7592dd0044064e551b903109cd84",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 344190,
+      "sharpness": 406.54,
+      "brightness": 50.38,
+      "contrast": 45.02,
+      "saturation": 0.106
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 4,
+      "instruction": 4.5,
+      "aesthetic": 4.5,
+      "artifacts": 4,
+      "note": "单人撑伞构图强，但倒影中招牌文字镜像错位（物理不合理）"
+    },
+    "expert_score": 4.250000000000001
+  },
+  {
+    "run_id": "still-v1-P-T3-01-nb21-fal",
+    "family": "T3",
+    "prompt_id": "P-T3-01",
+    "prompt": "写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "nb21-fal",
+      "model": "nb21",
+      "provider": "fal"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:33:56.207Z",
+    "latency_s": 25.2,
+    "cost_usd": 0.048885164,
+    "cost_source": "provider-usage.cost",
+    "status": "ok",
+    "artifact": "still-v1-P-T3-01-nb21-fal.png",
+    "artifact_bytes": 1866469,
+    "sha256": "55e0d5b755d26a0729c01c079d6084e8ce137a1b3f193e409b020831e36e1463",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1866469,
+      "sharpness": 983.99,
+      "brightness": 68.46,
+      "contrast": 60.79,
+      "saturation": 0.172
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 4,
+      "instruction": 5,
+      "aesthetic": 5,
+      "artifacts": 5,
+      "note": "电影感调色、反射干净、招牌为中文体系"
+    },
+    "expert_score": 4.650000000000001
+  },
+  {
+    "run_id": "still-v1-P-T3-01-nb21-replicate",
+    "family": "T3",
+    "prompt_id": "P-T3-01",
+    "prompt": "写实摄影：雨夜霓虹街道，湿地面反射招牌，35mm 镜头、浅景深、电影感调色，远处有行人撑伞，1:1 方形",
+    "expected_text": [],
+    "model": {
+      "id": "nb21-replicate",
+      "model": "nb21",
+      "provider": "replicate"
+    },
+    "params": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "extra": []
+    },
+    "requested_at": "2026-12-12T15:35:32.694Z",
+    "latency_s": 17.6,
+    "cost_usd": 0.034,
+    "cost_source": "estimate",
+    "status": "ok",
+    "artifact": "still-v1-P-T3-01-nb21-replicate.jpg",
+    "artifact_bytes": 269978,
+    "sha256": "88a3e19e07901b13a65be4771b4766e2baaef53d772d155d0e11eef7350d2606",
+    "auto": {
+      "text_coverage": null,
+      "text_cer": null,
+      "text_metric_reliable": null,
+      "text_unread_items": 0,
+      "aspect_dev": 0,
+      "width": 1024,
+      "height": 1024,
+      "bytes": 269978,
+      "sharpness": 1014.21,
+      "brightness": 79.13,
+      "contrast": 62.75,
+      "saturation": 0.197
+    },
+    "failures": [],
+    "text_detail": null,
+    "expert": {
+      "text_accuracy": 4.5,
+      "instruction": 5,
+      "aesthetic": 5,
+      "artifacts": 4.5,
+      "note": "招牌信息最丰富、街景最可信；个别招牌字为伪文字"
+    },
+    "expert_score": 4.750000000000001
+  }
+]

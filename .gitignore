@@ -1,0 +1,8 @@
+# 原始产物体积大，不进仓库（可由 bench/runner.mjs 复跑重建）
+bench/runs/**/*.png
+bench/runs/**/*.jpg
+bench/runs/**/*.jpeg
+bench/runs/**/*.webp
+# 站点用图由 bench/tools/make-thumbs.py 生成，仓库只保留派生图
+node_modules/
+*.log

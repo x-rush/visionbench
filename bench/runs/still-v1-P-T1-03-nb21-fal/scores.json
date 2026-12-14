@@ -1,0 +1,70 @@
+{
+  "run_id": "still-v1-P-T1-03-nb21-fal",
+  "auto": {
+    "text_coverage": 0.8333333333333334,
+    "text_cer": 0,
+    "text_metric_reliable": false,
+    "text_unread_items": 1,
+    "aspect_dev": 0.004444444444444399,
+    "width": 896,
+    "height": 1200,
+    "bytes": 2047436,
+    "sharpness": 3295.99,
+    "brightness": 73.52,
+    "contrast": 71.16,
+    "saturation": 0.319
+  },
+  "ocr_lines": 9,
+  "text_detail": [
+    {
+      "item": "西湖",
+      "hit": true,
+      "nearest": "西湖",
+      "cer": 0
+    },
+    {
+      "item": "声浪计划",
+      "hit": true,
+      "nearest": "声浪计划",
+      "cer": 0
+    },
+    {
+      "item": "2026.06.20-21",
+      "hit": true,
+      "nearest": "WEST LAKE SOUND WAVE",
+      "cer": 0
+    },
+    {
+      "item": "杭州黄龙体育中心",
+      "hit": true,
+      "nearest": "WEST LAKE SOUND WAVE",
+      "cer": 0
+    },
+    {
+      "item": "早鸟票",
+      "hit": false,
+      "nearest": "WEST LAKE SOUND WAVE",
+      "cer": 1
+    },
+    {
+      "item": "WEST LAKE SOUND WAVE",
+      "hit": true,
+      "nearest": "WEST LAKE SOUND WAVE",
+      "cer": 0
+    }
+  ],
+  "expected_text": [
+    "西湖",
+    "声浪计划",
+    "2026.06.20-21",
+    "杭州黄龙体育中心",
+    "早鸟票",
+    "WEST LAKE SOUND WAVE"
+  ],
+  "ocr_text": "WEST LAKE SOUND WAVE\n西湖\n声浪计划\n2026.06.20-21•杭州黄龙体育中心•参演乐队12组\n199\n可装竹划\n2026.06.20-21•杭州黄龙体育中心・参演乐队12组\n2026.06.20-21•杭州黄龙体育中心•参演乐队12組\n2026.06.20-21•杭州黄龙体育中心・参演乐队12組",
+  "failures": [
+    "OCR-UNCOVERED"
+  ],
+  "judges": [],
+  "human": null
+}
